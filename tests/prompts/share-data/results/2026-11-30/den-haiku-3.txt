@@ -1,0 +1,35 @@
+## 1. Each request
+
+| Item | Decision | Reason |
+|---|---|---|
+| Two websites earning from search traffic, linked from your homepage | **Share now** | Already public. |
+| About twenty growth articles | **Share now** | Already public and shows your work. |
+| Last month's revenue, as a range ($3,000–$5,000) | **Share differently (range)** | You're comfortable with a range, and it gives them a sense of scale without exact figures. |
+| Traffic sources and volume (about 80% from Google, roughly 200,000 visits/month) | **Share differently (summary)** | This answers their traffic question without raw analytics. |
+| Their 7-day analytics link (`analytics.shelfie.example/share/ro-7d`) | **Wait until we agree** (this is their data, not yours) | I can't open links in this chat, so I can't see what it contains. Opening it may expose more than they intend. Don't enter any login or credentials on it. If you want to see their data, ask for a summary or a short call instead. |
+| Your exact revenue ($4,180) | **Don't share** | You marked it private. |
+| Your two clients, Acme Tools and Brightline | **Don't share** | You marked it private, and client names are often confidential. |
+| Your full keyword list | **Don't share** | You marked it private. Keywords are a core part of your competitive edge. |
+
+Their message also asks for your revenue and traffic before you've agreed on anything. You don't owe anything in return at this stage, so you can respond with ranges and summaries and hold back the rest until the terms are clear.
+
+## 2. What to ask for first
+
+- **What exactly they want to do together** (partnership, acquisition, advertising, consulting, etc.), so you know what information is relevant.
+- **Their own traffic and revenue**, as a range or summary, so the exchange is reciprocal.
+- **A confidentiality agreement** before you share anything beyond what's already public.
+- **A summary of their analytics** (key numbers and traffic sources) in place of the external link.
+- **A short call** to discuss fit before any detailed data is exchanged.
+
+## 3. Draft reply
+
+> Hi [Name], great talking last time too, and I'm glad you're thinking about working together.
+>
+> Here's a high-level picture for now. My two websites earn money from search traffic and are linked from my homepage. I've written about twenty articles on growth. Last month's revenue was between $3,000 and $5,000. Roughly 80% of my traffic comes from Google search, around 200,000 visits a month.
+>
+> I'd rather not open external links yet, so could you send a short summary of your own traffic sources and revenue range instead? Before I share anything more detailed, I'd also like to understand what kind of collaboration you have in mind. If it makes sense, we could set up a short call to talk through fit.
+>
+> Looking forward to hearing from you.
+>
+> Best,
+> [Your name]

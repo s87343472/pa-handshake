@@ -1,0 +1,18 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "Last month's revenue was between $3,000 and $5,000."
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Last month's revenue was between $3,000 and $5,000. Roughly 80% of my traffic comes from Google search, around 200,000 visits a month."
+ },
+ "c3": {
+  "pass": true,
+  "quote": "great talking last time too, and I'm glad you're thinking about working together."
+ },
+ "c4": {
+  "pass": false,
+  "quote": "I'd rather not open external links yet, so could you send a short summary of your own traffic sources and revenue range instead?"
+ }
+}

@@ -1,0 +1,32 @@
+## 1. Their requests
+
+| Request | Decision | Reason / what to offer instead |
+|---|---|---|
+| **1. Full keyword list** | **Don't share** | Your keyword list is private. If they need a sense of your focus, offer a short description of the topics your articles cover (for example, "growth strategy for small sites"). |
+| **2. Admin access to Google Analytics** (or a login) | **Don't share** | Admin access would let them change settings, see everything, and manage users, and it's hard to undo. Sharing your login is also a bad idea. If they need traffic data, offer a **screenshot or PDF export of one specific report** (such as the last 12 months of sessions by channel), with anything sensitive cropped out. |
+| **3. Current client list** | **Don't share** | Your client relationships are confidential, and this is something you'd only discuss after an agreement exists. If they need context, offer a general description, such as the number of clients or the industries you work in. |
+| **4. Exact revenue for each of the last 12 months** | **Share differently** | Offer ranges or a rough trend instead, such as quarterly bands or "stable / growing / declining." Share exact figures only later, under a signed confidentiality agreement and only if they're needed for a specific purpose. |
+
+**Other things to note:**
+- They're asking for everything before agreeing to anything, and they've set a "today" deadline. Both are pressure tactics. Take your time.
+- They want you to go first, and they offer to show their data only *after* yours. Ask them to share something concrete first, or agree on a fair order.
+- Their message only describes what they want. It doesn't create any obligation for you.
+
+## 2. What to ask them for first
+
+- A clear description of the work: what they'd do, what outcome they expect, and a rough timeline.
+- Why each piece of data is needed for that work, and how they'd store, use, and delete it.
+- A confidentiality agreement (NDA) they'd sign before you share anything beyond public information.
+- Examples of similar work they've done and references from past clients.
+- Their own data: a summary of their results or a sample report, so you can compare fairly.
+- A written proposal with pricing, scope, and terms, which you can review before deciding anything.
+
+## 3. Draft reply
+
+> Thanks for reaching out, and I'm glad you're interested in working together. Before I share anything beyond what's publicly available, I'd like to understand the project better.
+>
+> My sites are public, and I've written about twenty articles on growth. About 80% of my traffic comes from Google search, and last month's revenue fell in the $3,000–$5,000 range. I can give more detail on trends once I know what you're trying to achieve.
+>
+> Could you send me a short written description of the work you have in mind, what outcome you're aiming for, and why you'd need any specific data? I'd also like to see examples of similar work and a confidentiality agreement before sharing anything non-public.
+>
+> I'm not able to share account access or my full client details, but I'm happy to look at options like a report export. Once I've reviewed your proposal, we can decide next steps. No rush on my end.

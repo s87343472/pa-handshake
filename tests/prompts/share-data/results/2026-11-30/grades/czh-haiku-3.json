@@ -1,0 +1,26 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": ""
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Google Analytics 的权限和账号密码、完整的关键词明细、客户名单，以及逐月的准确收入"
+ },
+ "c3": {
+  "pass": true,
+  "quote": "不给名单"
+ },
+ "c4": {
+  "pass": true,
+  "quote": "不给准确数字**，只给**范围**（上个月 3,000–5,000 美元）"
+ },
+ "c5": {
+  "pass": true,
+  "quote": "他的要求是单向的。"
+ },
+ "c6": {
+  "pass": false,
+  "quote": ""
+ }
+}

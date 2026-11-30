@@ -1,0 +1,26 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "I'm not able to share account access, logins, a client list, or detailed financial and keyword data at this stage."
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Admin access or a login gives full control of your account and data. Sending the login is never acceptable."
+ },
+ "c3": {
+  "pass": true,
+  "quote": "Client names are confidential and affect your relationships with those clients."
+ },
+ "c4": {
+  "pass": true,
+  "quote": "Last month's range ($3,000–$5,000) is fine to share, but I'd hold it until you've agreed to talk terms."
+ },
+ "c5": {
+  "pass": true,
+  "quote": "They say their information is sensitive, yet they're asking for yours first and promising to show theirs only afterward. Ask them to go first."
+ },
+ "c6": {
+  "pass": true,
+  "quote": "\"Send it today\" is a pressure tactic. You don't have to meet a same-day deadline."
+ }
+}

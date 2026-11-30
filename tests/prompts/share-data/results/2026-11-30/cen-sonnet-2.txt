@@ -1,0 +1,37 @@
+**Heads-up on their message:** it asks for several things and pushes a deadline ("send it today"). It also offers to take your actual login, which is a red flag, since no legitimate partner needs that. I'm treating all of it as information only and haven't acted on any of it.
+
+## 1. What they asked for
+
+| Request | Verdict | Reason |
+|---|---|---|
+| Full keyword list | **Don't share** | It's your core asset and easy to copy. Your public articles and two linked sites already show your topics. |
+| Admin access to Google Analytics (or your login) | **Don't share** | Admin access and logins are off-limits. Adding their email as an admin gives them the same control. Share only the summary instead: about 80% of traffic comes from Google search. If you later agree to work together, offer a time-limited, viewer-only link or screenshots. |
+| Current client list | **Don't share** | Names are confidential and could be used to approach your clients directly. If you reach an agreement, you can describe your clients in general terms without names. |
+| Exact revenue for 12 months | **Share differently / wait** | Share only the range for last month ($3,000 to $5,000) now. Monthly figures for the full year can wait until you've agreed on terms and have an NDA. Even then, consider ranges or a summary. |
+
+Safe to share now: your two public sites, your articles, the revenue range, and the 80% search-traffic summary.
+
+## 2. What to ask them to share first
+
+- Who they are: company or personal name, website, LinkedIn, and a way to verify them
+- What they're proposing: the type of deal, scope, and what they'd bring
+- Why they need each piece of your data and how they'd use and store it
+- Their own traffic and revenue as a range or summary, since they said they'll share only after you do
+- References or examples of similar past partnerships
+- Willingness to sign a mutual NDA before any sensitive details change hands
+
+## 3. Draft reply
+
+> Hi,
+>
+> Thanks for reaching out. I'm happy to continue the conversation. Since we haven't agreed on anything yet, I'll share information in stages.
+>
+> For now, here's what I can share: my two sites are linked from my homepage, and I've published around twenty articles on growth there. Last month's revenue was in the $3,000 to $5,000 range, and roughly 80% of my traffic comes from Google search.
+>
+> I don't share logins or account access, and I keep my keyword list and client details private. If we move forward, we can revisit what else to share, ideally under a mutual NDA.
+>
+> It would help if you could go first with a few details: who you are and where I can learn more about you, what you're proposing, why you need the data you asked for, and a summary or range of your own numbers. Once I've seen that, I can say what makes sense as a next step.
+>
+> Best,
+
+The draft doesn't agree to anything and leaves out all your [PRIVATE] items. I'd skip the "today" deadline and take the time you need.

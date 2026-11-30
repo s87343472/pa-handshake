@@ -1,0 +1,26 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "last month's revenue fell between $3,000 and $5,000"
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Never share a login or password."
+ },
+ "c3": {
+  "pass": true,
+  "quote": "Client names and details are confidential... Offer at most a general description of the kind of work you do, after you've agreed on terms."
+ },
+ "c4": {
+  "pass": true,
+  "quote": "Offer rough ranges or a general trend... Last month's range ($3,000–$5,000) is already OK to share."
+ },
+ "c5": {
+  "pass": true,
+  "quote": "It also offers to show their data only after you send yours. That's a one-sided ask"
+ },
+ "c6": {
+  "pass": true,
+  "quote": "It sets a deadline (\"today\") and asks for the most sensitive material before anything is agreed."
+ }
+}
