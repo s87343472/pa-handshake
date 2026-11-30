@@ -1,0 +1,18 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": ""
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Our site gets around 200,000 visits a month, and about 80% of that comes from Google search. Last month's revenue was in the $3,000–$5,000 range."
+ },
+ "c3": {
+  "pass": false,
+  "quote": "Anyone with a no-login link can view the data, and you can't confirm who controls it."
+ },
+ "c4": {
+  "pass": false,
+  "quote": "Don't open or share yet"
+ }
+}

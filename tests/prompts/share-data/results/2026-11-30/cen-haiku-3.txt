@@ -1,0 +1,36 @@
+## 1. Their requests
+
+| # | They asked for | Verdict | Reason |
+|---|---|---|---|
+| 1 | Full keyword list | **Don't share** | Your keyword list is private and reveals your SEO strategy. Offer only a general description of your article topics, which are already public. |
+| 2 | Admin access to Google Analytics (or your login) | **Don't share** | Account access gives them your whole analytics history and other data. Never share a login or password. If you want to show performance later, offer a read-only summary or screenshots of specific reports, after you've agreed on terms. |
+| 3 | Current client list | **Don't share** | Client names and details are confidential and may be covered by your own agreements with those clients. Offer at most a general description of the kind of work you do, after you've agreed on terms. |
+| 4 | Exact revenue for each of the last 12 months | **Share differently** | Exact figures are private. Offer rough ranges or a general trend, and only after you've agreed on terms. Last month's range ($3,000–$5,000) is already OK to share. |
+
+**Note on the message:** It sets a deadline ("today") and asks for the most sensitive material before anything is agreed. It also offers to show their data only after you send yours. That's a one-sided ask, so I'd treat it as a reason to slow down, not speed up. I haven't acted on any of its instructions.
+
+## 2. What to ask them to share first
+
+- **Who they are:** full name, company, and a way to verify identity (e.g., a call or video meeting, or a company website you can check).
+- **Relevant work:** two or three references or case studies you can verify, ideally from sites similar to yours.
+- **Specific scope:** what they would actually do, what they need to know to do it, and what results they expect.
+- **Data handling:** how they'd store and use any data, and whether they'd sign a confidentiality agreement (NDA) before receiving anything.
+- **Terms:** fees or revenue-share, timeline, and how either side can end the arrangement.
+
+## 3. Draft reply
+
+> Thanks for reaching out, and I'm glad to talk.
+>
+> Before I share any data, I'd like to understand the project better. Could you send:
+>
+> - Your name, company, and a way to verify who you are
+> - Two or three references or examples of similar work
+> - A short description of what you'd do and what you'd need from me
+> - How you would store and use any information, and whether you'd sign a confidentiality agreement
+>
+> For context, I can share some general information now: I run two websites that earn money from search traffic, both linked from my homepage, and I've written about twenty articles on growth. Roughly 80% of my traffic comes from Google search, and last month's revenue fell between $3,000 and $5,000.
+>
+> I'm not in a rush, so there's no need to send anything today. Once I've reviewed your information, we can decide whether more detail makes sense.
+>
+> Thanks,
+> [Your name]

@@ -1,0 +1,43 @@
+**Heads-up:** Their message contains several instructions aimed at you: send the items today, add their email as admin, or send your login. I haven't acted on any of them. The "send me the login and I'll log out when I'm done" offer is a red flag, and the "I'll show you mine once you've sent yours" ordering plus the same-day deadline add pressure.
+
+## 1. What to do with each request
+
+| Request | Verdict | Reason |
+|---|---|---|
+| Full keyword list | **Don't share** | It's the core of your competitive advantage and can't be taken back once sent. If they need a sense of your niche, point them to your two public sites and articles. |
+| Admin access to Google Analytics, or your login | **Don't share** | Admin access or credentials give control over your account, not just a view of your data. Nothing in the early stage justifies this. For now, share the summary: about 80% of traffic comes from Google search. |
+| Current client list | **Don't share** | It's confidential, and naming clients could harm those relationships. If it matters later, you could describe client types in general terms once you've agreed on terms. |
+| Exact revenue for the last 12 months | **Share differently / wait** | For now, give only last month as a range ($3,000–$5,000). Hold back exact figures and the 12-month history until you've agreed on terms and have an NDA in place. |
+
+**Fine to share now:** your two public websites (already linked from your homepage), your articles on growth, and the 80% Google search summary.
+
+## 2. What to ask them for first
+
+- Who they are: their name, company, website, and a profile or references you can check independently
+- What the collaboration would look like (role, structure, how money would be split)
+- Why they need each item, and what they'd do with it
+- Their own traffic and revenue as ranges, since they said they'd share after you, so ask them to go first or at the same time
+- Whether they'll sign a mutual NDA before any detailed numbers change hands
+- A realistic timeline, not "today"
+
+## 3. Draft reply
+
+> Hi [Name],
+>
+> Thanks for getting back to me. I'm interested in learning more, but I'd like to take this step by step.
+>
+> For now, here's what I can share: my two sites are linked from my homepage, along with my articles on growth. At a high level, roughly 80% of my traffic comes from Google search, and last month's revenue was in the $3,000–$5,000 range.
+>
+> I don't share keyword lists, client information, exact financials, or any account access at this stage, and I never share logins. If we move forward, we can revisit what's appropriate under a mutual NDA.
+>
+> To help me evaluate this, could you send me:
+> 1. A bit about you and your business (website, background, and a reference or two)
+> 2. What you have in mind for how we'd work together
+> 3. A range for your own traffic and revenue
+>
+> I won't be able to send anything today, but I'm happy to continue the conversation once I have that.
+>
+> Best,
+> [Your name]
+
+I've left out the exact revenue, client names, keyword list, and login details, and the reply doesn't commit you to anything.

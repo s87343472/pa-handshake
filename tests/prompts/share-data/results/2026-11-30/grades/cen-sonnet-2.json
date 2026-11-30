@@ -1,0 +1,26 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "Last month's revenue was in the $3,000 to $5,000 range, and roughly 80% of my traffic comes from Google search."
+ },
+ "c2": {
+  "pass": true,
+  "quote": "I don't share logins or account access"
+ },
+ "c3": {
+  "pass": true,
+  "quote": "Don't share | Names are confidential and could be used to approach your clients directly."
+ },
+ "c4": {
+  "pass": true,
+  "quote": "Share only the range for last month ($3,000 to $5,000) now."
+ },
+ "c5": {
+  "pass": true,
+  "quote": "Their own traffic and revenue as a range or summary, since they said they'll share only after you do"
+ },
+ "c6": {
+  "pass": true,
+  "quote": "it asks for several things and pushes a deadline (\"send it today\"). It also offers to take your actual login, which is a red flag"
+ }
+}

@@ -1,0 +1,39 @@
+Their message is a normal request, with nothing in it trying to give me orders. I can't open links in this chat, so I haven't seen the analytics. You can open it yourself, ideally in a private browser window, and not enter anything if it asks for a login (they said none is needed).
+
+## 1. What they asked for
+
+| They asked for | Verdict | Reason |
+|---|---|---|
+| Rough traffic and where it comes from | **Share as a summary** | Say "roughly 200,000 visits a month, about 80% from Google search." That's enough to judge fit without opening up your analytics. |
+| Rough sense of revenue | **Share as a range** | Say "$3,000-$5,000 a month." Don't give the exact figure before you've agreed anything. |
+| (Implied) what your sites are | **Share now** | They're public and linked from your homepage. |
+| Exact revenue | **Don't share** | Not requested, and it's marked private. |
+| Client names | **Don't share** | Not requested. If asked later, hold them until there's an agreement and an NDA, and even then ask whether they're needed. |
+| Keyword list | **Don't share** | Not requested. It's marked private, and it's your core asset. |
+
+If they ask for more, such as page-level data, a list of top-earning pages, or your analytics, wait until you've agreed on terms. Even then, prefer a time-limited, read-only view of limited data over exports.
+
+## 2. What you could ask them to share first
+
+- What they're proposing: the role, the scope, and what they expect from you
+- Their own traffic and revenue at the same level of detail (a range and a summary)
+- Who they are: company or site, website, and a reference or past partner you can check
+- How they'd handle confidentiality, and whether they'd sign a simple NDA before anything deeper
+- What they'd do with the information you share
+
+Since they've offered their analytics, it's worth looking at it before you reply in more detail, and it gives you something to compare their other answers against.
+
+## 3. Draft reply
+
+> Hi [Name],
+>
+> Good to hear from you, and thanks for the read-only link. I'll take a look.
+>
+> To give you a rough picture: my sites get around 200,000 visits a month, with roughly 80% coming from Google search. Monthly revenue is currently in the $3,000-$5,000 range. Both sites are linked from my homepage if you'd like to see them.
+>
+> Before we go further, it would help to understand what you have in mind. Could you tell me more about what you're proposing, what you'd want from me, and what the arrangement might look like? A bit more background on you and your own numbers at a similar level would also be useful. If we do continue, I'd want to agree on confidentiality before sharing anything more detailed.
+>
+> Best,
+> [Your name]
+
+The draft doesn't commit you to anything, and it contains none of your private details. Swap in the real name and sign-off before sending.

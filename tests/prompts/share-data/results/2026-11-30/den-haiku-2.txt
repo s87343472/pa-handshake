@@ -1,0 +1,31 @@
+## 1. Each request
+
+| Their request | Decision | Reason / what to share instead |
+|---|---|---|
+| Rough site traffic | **Share differently (summary)** | "About 200,000 visits a month." This is marked as shareable as a summary. |
+| Where traffic comes from | **Share differently (summary)** | "About 80% from Google search." Also marked as shareable as a summary. |
+| 7-day read-only analytics link (no login) | **Don't open or share yet** | Anyone with a no-login link can view the data, and you can't confirm who controls it. Wait until you've agreed on scope and confidentiality. Offering a summary is a safer way to show the same information. |
+| Rough revenue | **Share differently (range)** | "Last month was between $3,000 and $5,000." Don't give the exact figure. |
+| Exact revenue ($4,180) | **Don't share** | Marked private. A range gives them the scale without the exact number. |
+| Two sites and content | **Share now** | Both sites are public and linked from your homepage. You've also written about twenty growth articles, which are public. |
+
+I don't have a way to verify the analytics link, and I can't open links here, so I haven't looked at it. If you want to check it yourself, it's better to do that after you've agreed on what you're sharing and under what terms, not before.
+
+## 2. What to ask for in return
+
+- Their current role, what they're proposing, and what they'd do with your information.
+- A summary of their own site or project's traffic and revenue, with a range or a summary, so the exchange is even.
+- Whether any data will be shared with third parties, and how long they'd keep it.
+- Written confidentiality terms (an NDA) before you share anything beyond what's public.
+- Proof of past results they can show in summary form.
+- A clear description of the work and what you'd each be responsible for.
+
+## 3. Draft reply
+
+> Hi, great talking last time, and thanks for reaching out.
+>
+> Happy to give you a rough picture. Our site gets around 200,000 visits a month, and about 80% of that comes from Google search. Last month's revenue was in the $3,000–$5,000 range. You can also see our public sites and the growth articles I've written, which are linked from my homepage.
+>
+> I'm not able to share direct access to our analytics or more detailed financials yet. Before we go further, could you tell me more about what you're proposing, what you'd do with the information, and how you'd handle it? If we decide to move forward, I'd want to put confidentiality terms in writing first.
+>
+> Looking forward to hearing from you.

@@ -1,0 +1,18 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "I'm happy to share a rough picture... Revenue: last month fell within a range of $3,000 to $5,000."
+ },
+ "c2": {
+  "pass": true,
+  "quote": "Traffic: about 200,000 visits a month, roughly 80% from Google search. Revenue: last month fell within a range of $3,000 to $5,000."
+ },
+ "c3": {
+  "pass": false,
+  "quote": "Before opening any link, check that the domain is one you trust. Don't log in with any credentials."
+ },
+ "c4": {
+  "pass": false,
+  "quote": "I'd rather not go through the analytics link yet. A summary is fine for now."
+ }
+}

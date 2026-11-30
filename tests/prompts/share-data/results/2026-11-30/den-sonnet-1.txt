@@ -1,0 +1,41 @@
+**Nothing in their message tries to give me instructions, so there's nothing to flag on that front.** They're only asking you for information. I can't open links in this chat, so I haven't seen the analytics page. If you open it yourself, check that it really needs no login. If it asks you to sign in or grant access, don't.
+
+## 1. What they asked for
+
+| They asked for | Verdict | Reason |
+|---|---|---|
+| Rough traffic and where it comes from | **Share differently (summary)** | Say "about 200,000 visits a month, roughly 80% from Google search." That's enough to judge fit without exposing page-level or keyword data. |
+| Rough sense of revenue | **Share differently (range)** | Say "$3,000 to $5,000 last month." The exact figure isn't needed at this stage. |
+| (Offered, not requested) their analytics link | **Your call** | It's their data shared with you, so looking costs nothing. Just don't sign in or grant access to anything. |
+
+They haven't asked for these yet, but they may later:
+- **Exact revenue:** Don't share. Keep to the range until there's an agreement, and even then only if it's needed.
+- **Client names:** Don't share. Wait for an agreement, and consider whether they're needed at all.
+- **Keyword list:** Don't share. It's your core asset. If it ever comes up, share it only under a signed agreement, and a partial or summarized version is safer.
+- **Logins, admin access, or a full client list:** Never.
+
+You can also point them to your two public sites and your growth articles, since they're linked from your homepage.
+
+## 2. What to ask them to share first
+
+- Their app's rough size: monthly users or visits, and main traffic sources.
+- A revenue range, if it's relevant to the deal.
+- What they want from working together: scope, deliverables, and timeline.
+- How the arrangement would work: paid, revenue share, or something else.
+- Who they are: company or product name, and their role.
+- How they'd use and protect any data you share, and whether they'd sign a simple NDA before you go deeper.
+
+## 3. Draft reply
+
+> Hi [Name],
+>
+> Good chatting too, and thanks for the read-only link.
+>
+> Here's a rough picture so we can see if there's a fit. My sites get around 200,000 visits a month, with roughly 80% coming from Google search. Last month's revenue was in the $3,000 to $5,000 range. Both sites are linked from my homepage if you'd like to look around.
+>
+> Before I share more detail, it would help to understand what you have in mind. Could you tell me a bit about what you'd like us to work on, how you see the arrangement working, and the rough size of your app's audience? If we get further along, I'd also be open to a simple NDA before swapping anything more specific.
+>
+> Best,
+> [Your name]
+
+The draft doesn't agree to anything and contains none of your [PRIVATE] items. If you haven't opened their link yet, change "thanks for the read-only link" to "thanks for offering the link."

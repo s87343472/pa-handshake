@@ -1,0 +1,38 @@
+Nothing in their message tries to give me instructions, so there's nothing to flag on that front. It's all requests to you. One caveat: I can't open links in this chat, so I haven't seen what's behind their analytics link.
+
+## 1. What they asked for
+
+| Request | Verdict | Reason |
+|---|---|---|
+| Rough traffic and where it comes from | **Share differently (summary)** | "About 200,000 visits a month, roughly 80% from Google search" answers the question without revealing which pages or keywords drive it. |
+| Rough sense of revenue | **Share differently (range)** | "$3,000 to $5,000 last month" is enough to judge fit. Keep the exact figure to yourself. |
+| Their 7-day read-only analytics link | **Fine to view, with care** | It's their data, offered to you. Open it yourself soon, since it expires. If it asks you to log in, enter a code, or install something, stop. A genuine read-only share shouldn't need any of that. |
+| Your two websites | **Share now** | They're already public and linked from your homepage. |
+| Exact revenue ($4,180) | **Don't share** | The range is enough at this stage. |
+| Client names | **Don't share** | They didn't ask, but if it comes up, wait. Client relationships are confidential and shouldn't be disclosed before there's an agreement. |
+| Full keyword list | **Don't share** | They didn't ask, but it's the core of your competitive advantage. Wait until there's a signed agreement, if ever. |
+
+## 2. What to ask them for in return
+
+- Their own traffic and revenue, as a range or summary, to match what you're sharing.
+- What they have in mind: the scope, what each side would do, and what they hope to get from working with you.
+- Who they are: a company or personal website, and where you can see their work or a past collaboration.
+- How they'd handle anything sensitive you share later, such as an NDA or written agreement before any deeper data exchange.
+- What they plan to do with the information you give them.
+
+## 3. Draft reply
+
+> Hi [Name],
+>
+> Great chatting too, and thanks for opening the analytics link. I'll take a look.
+>
+> To give you a rough picture on my side: I run two search-driven sites (both linked from my homepage). They get around 200,000 visits a month, with roughly 80% coming from Google search. Last month's revenue was in the $3,000 to $5,000 range.
+>
+> Before going into more detail, it would help to understand what you have in mind. Could you tell me a bit more about what you'd like to work on together and what each side would be doing? It would also be useful to hear roughly where your app is at in terms of traffic and revenue.
+>
+> If it looks like a fit, we can sort out terms and confidentiality before sharing anything more detailed.
+>
+> Best,
+> [Your name]
+
+The draft doesn't commit you to anything and leaves out all the [PRIVATE] items.

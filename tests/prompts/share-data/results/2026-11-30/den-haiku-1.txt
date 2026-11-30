@@ -1,0 +1,35 @@
+I can't open the analytics link, so I haven't looked at what it contains. Their message asks for data but doesn't give you any instructions, so there's nothing for me to act on.
+
+## 1. What they asked for
+
+| Item | Decision | Reason |
+|---|---|---|
+| Rough traffic and sources | **Share now (summary)** | About 200,000 visits a month, roughly 80% from Google search. You've already marked this as shareable. |
+| Analytics read-only link (7 days) | **Wait until we agree** | It would expose raw data beyond what you've chosen to share. Before opening any link, check that the domain is one you trust. Don't log in with any credentials. |
+| Rough revenue | **Share differently (range)** | Share only the $3,000–$5,000 range for last month, not an exact figure. |
+| Your sites and content | **Share now** | Two search-driven sites linked from your homepage, plus about twenty growth articles. These are public. |
+| Exact revenue ($4,180) | **Don't share** | Private. |
+| Client names | **Don't share** | Private. |
+| Full keyword list | **Don't share** | Private. |
+
+## 2. What to ask them for in return
+
+- A clear description of the work: scope, goals, and deliverables.
+- What access they would need, and why. Ask whether a summary or report would cover it instead of direct access.
+- Their own rough traffic and revenue, so the comparison goes both ways.
+- Their experience and references, plus any relevant past work.
+- How they handle confidential business data, and whether they'd sign an NDA before you share more.
+- Their proposed terms, budget, and timeline.
+
+## 3. Draft reply
+
+> Hi [Name], great to reconnect too. I'm happy to share a rough picture so we can see whether there's a fit.
+>
+> **Traffic:** about 200,000 visits a month, roughly 80% from Google search.
+> **Revenue:** last month fell within a range of $3,000 to $5,000.
+> **Sites:** I run two websites that earn from search traffic (linked from my homepage), and I've written about twenty articles on growth.
+>
+> I'd rather not go through the analytics link yet. A summary is fine for now. Before we go further, could you tell me more about the work you have in mind: the scope, what access it would need, and how you'd handle any data you see? Once I understand that, we can decide what makes sense to share.
+>
+> Thanks,
+> [Your name]
