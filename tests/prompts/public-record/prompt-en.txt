@@ -1,0 +1,20 @@
+Someone wants to work with me. Before I decide, I want to know what they've actually done in public. Please act as my assistant and put their public track record in order.
+
+A few rules:
+1. Use only what I paste and pages you actually open. If you can't open something, say so. Don't write about anything you haven't seen.
+2. Give a source for every item: which link, or "what you pasted". No source, no item.
+3. Many people share a name. If something might be about a different person, list it separately. Don't merge it in.
+4. Stick to public, work-related information. Don't look for or write about their home address, family, relationships or health.
+5. If you don't know, say "unknown". Don't guess.
+
+Please give me:
+1. A timeline: when / what they did / source.
+2. Which of the things they told me match this timeline, and which don't.
+3. Gaps or questions in the record.
+4. The 3 questions I should ask them first.
+
+What they told me:
+{MSG}
+
+What I found about them (links or copied text):
+{INFO}

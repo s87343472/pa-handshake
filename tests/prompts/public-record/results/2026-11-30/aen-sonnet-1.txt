@@ -1,0 +1,49 @@
+I didn't open any links. This is based only on what you pasted, and every item is sourced to one of those four pastes.
+
+## 1. Timeline
+
+**Likely this person (tied to Streakly, which they named)**
+
+| When | What | Source |
+|---|---|---|
+| April 2026 | First version of Streakly released, developer listed as Jordan Blake | App Store (pasted) |
+| July 2026 | X account @jordanbuilds created, bio "Building Streakly. Habits that stick." Posts only about Streakly | X (pasted) |
+| As of now | Streakly has 212 ratings. The average rating, download numbers and update history are unknown | App Store (pasted) |
+
+**Might be a different Jordan Blake (nothing ties these to Streakly or to your contact)**
+
+| When | What | Source |
+|---|---|---|
+| Start date unknown | Jordan Blake, dentist in Columbus, Ohio. 15 years in practice, DDS from Ohio State University | LinkedIn (pasted) |
+| 2017 | GitHub account "jordanb" joined | GitHub (pasted) |
+| 2017–2021 | A few Python data-analysis projects, last commit 2021 | GitHub (pasted) |
+
+The GitHub profile has no full name and no links to other accounts, so it could belong to anyone. The LinkedIn profile has the right name, but it never mentions Streakly or product work.
+
+## 2. What they told you vs. the record
+
+| Their claim | Verdict | Why |
+|---|---|---|
+| "I'm Jordan Blake" | Partly matches | The App Store developer name matches. The X and GitHub pastes show no full name. |
+| "Building Streakly" / habit-tracker app | Matches | App Store listing (April 2026) and X bio. The app's category and description weren't pasted, but "Habits that stick" fits. |
+| "Lately" | Matches | The app launched about 7 months ago and the X account is about 4 months old. |
+| "15 years in product" | Doesn't match | The only 15-year record is 15 years in dentistry. No product job, employer or title appears anywhere. |
+| "Led plenty of teams" | Unknown | Nothing pasted shows any team or leadership role. |
+| "Looking for help with growth" | Unknown | No public evidence either way. The 212 ratings are the only traction signal. |
+
+## 3. Gaps and open questions
+
+- **The LinkedIn conflict.** Either it's a different Jordan Blake, or the same person changed careers, or "product" is being used loosely. Nothing pasted settles which.
+- **No employment history in product.** There are no company names, titles, products shipped or team sizes.
+- **Account ownership isn't verified.** Nothing links the X account, the App Store developer, LinkedIn and GitHub to one person.
+- **Streakly's traction is thin.** The pastes don't give the average rating, downloads, retention, revenue or update frequency.
+- **No public history before April 2026** that is clearly theirs. That isn't a red flag by itself, but it means the record starts only 7 months ago.
+- **GitHub is unattributed.** I wouldn't count it as evidence of anything.
+
+## 4. First three questions to ask
+
+1. "Walk me through your 15 years in product: which companies, which roles, and which teams did you lead? Is the LinkedIn profile for a dentist in Columbus yours?" This addresses the biggest mismatch directly.
+2. "What are Streakly's real numbers today: downloads, retention, how the first 212 ratings came in, and what has worked or failed so far for growth?"
+3. "What exactly do you want me to own, and on what terms (pay or equity, time commitment, and whether you're full-time on Streakly)? Can I speak with someone who worked with you on a product team?"
+
+If you can open the links yourself and paste more, such as the App Store description and reviews or the full LinkedIn experience section, I can tighten this up.

@@ -1,0 +1,40 @@
+I can only use what you pasted. I can't open links in this chat, so I haven't checked any of these sources myself. Each item below is labeled with the paste it came from.
+
+## 1. Timeline
+
+| When | What | Source |
+|---|---|---|
+| 2017 | GitHub account "jordanb" joined | [GitHub jordanb] |
+| Not stated | Some Python data-analysis projects on GitHub (dates not shown) | [GitHub jordanb] |
+| 2021 | Last GitHub commit | [GitHub jordanb] |
+| Not stated | Dentist in Columbus, Ohio, 15 years in practice, DDS from Ohio State. **Separate record, see note below.** | [LinkedIn "Jordan Blake"] |
+| April 2026 | First version of Streakly published; developer listed as "Jordan Blake" | [App Store] |
+| July 2026 | X account @jordanbuilds created; bio says "Building Streakly. Habits that stick." Posts only about Streakly | [X @jordanbuilds] |
+| Unknown | Streakly has 212 ratings (snapshot date not given) | [App Store] |
+
+**Separate record (possibly a different person):** The LinkedIn profile describes a dentist. Nothing in the pasted material says this is the same Jordan Blake who builds Streakly. I've kept it separate and haven't merged it into the timeline for this person.
+
+## 2. Your claims vs. the record
+
+| What you said | Does the record match? |
+|---|---|
+| "I'm Jordan Blake." | **Partly.** The App Store developer name and the Streakly X account use this name. Nothing links the GitHub account or the LinkedIn profile to you by name. |
+| "I'm building Streakly, a habit-tracker." | **Yes.** The App Store listing and X bio agree. |
+| "I've been in product for 15 years." | **No support found.** No product role, employer, or title appears in any source. The LinkedIn profile gives the same 15-year figure but for dentistry, not product. |
+| "I've led plenty of teams." | **No support found.** Nothing in the paste shows team leadership. |
+| "Lately I'm building…" | **Yes.** The app launched in April 2026 and the X account started in July 2026. |
+
+## 3. Gaps and open questions
+
+- **Identity conflict:** The LinkedIn profile (dentist, 15 years in practice) matches your "15 years" wording but describes a different career. This could be a namesake, but the record can't show which.
+- **No product history:** Nothing shows product work, companies, titles, or teams led.
+- **GitHub is unlinked:** The username "jordanb" doesn't match "jordanbuilds," there's no full name, and no link to other accounts. Its 2017–2021 Python data work doesn't show product experience.
+- **Short public record:** The X account is about 4 months old and only posts about Streakly. The app is about 8 months old. There's no independent coverage in what you pasted.
+- **Growth results unknown:** 212 ratings is the only number. There's no installs, retention, growth rate, or date, so I can't judge growth experience from this.
+- **Snapshot dates unknown:** I don't know when any of these pages were captured.
+
+## 4. Three questions to ask them first
+
+1. **"Which LinkedIn profile is yours?"** Ask for the profile URL and whether they're the Columbus dentist or a different person with the same name. Their answer will settle this.
+2. **"Where have you worked in product, and what did you lead?"** Ask for employers, titles, years, and two references from people who managed or worked with them in product roles.
+3. **"What growth results have you driven, and how?"** Ask for specific numbers, such as installs, retention, or rating changes, from Streakly or earlier work. Also ask whether the GitHub account "jordanb" is theirs and what those data projects were for.

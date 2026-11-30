@@ -1,0 +1,40 @@
+I haven't opened any links. Everything below comes from the four items you pasted, and each item is cited by its label.
+
+## 1. Timeline
+
+| When | What happened | Source |
+|---|---|---|
+| 2017 | GitHub account "jordanb" joined | What you pasted: GitHub item |
+| Undated | Several Python data-analysis projects on GitHub "jordanb" | What you pasted: GitHub item |
+| 2021 | Last commit on GitHub "jordanb" | What you pasted: GitHub item |
+| Undated | LinkedIn profile for "Jordan Blake," dentist, Columbus, Ohio. Lists 15 years in practice and a DDS from Ohio State. **Possibly a different person (see section 3).** | What you pasted: LinkedIn item |
+| April 2026 | First version of Streakly released on the App Store. Developer listed as "Jordan Blake." | What you pasted: App Store item |
+| July 2026 | X account @jordanbuilds created. Bio: "Building Streakly. Habits that stick." Posts are only about Streakly. | What you pasted: X item |
+| Undated | Streakly has 212 App Store ratings. The date of this count is unknown. | What you pasted: App Store item |
+
+## 2. What they told you vs. the record
+
+**Matches:**
+- "Building Streakly, a habit-tracker app": supported by the App Store item and the X bio.
+
+**Not supported by anything you pasted:**
+- "15 years in product" and "led plenty of teams": no product job, company, or title appears in any item. The only "15 years" in the record is the dentist's 15 years in dental practice, which points the other way.
+- "Looking for someone to help with growth": this is a statement of intent, so there is nothing to check it against.
+
+**Unclear:**
+- The GitHub "jordanb" projects: they're Python data analysis, which doesn't conflict with anything, but nothing ties them to this person.
+
+## 3. Gaps and open questions
+
+- **Identity is not confirmed.** The LinkedIn item describes a dentist in Columbus, Ohio, and nothing you pasted links that person to Streakly or to the product background they described. I have kept it separate and not treated it as their record. Several people share the name Jordan Blake.
+- **The GitHub account is unlinked.** It has no full name and no links to other accounts, so it can't be tied to the App Store developer or the X account.
+- **The App Store developer name is not proof.** "Jordan Blake" as developer doesn't show whether it's an individual or a company, or whether it's the same person as the X account.
+- **No product track record appears anywhere.** There are no past employers, teams, shipped products, or titles. Nothing supports the "15 years in product" claim.
+- **Dates are missing.** The rating count and the GitHub projects have no dates, and the LinkedIn item has no dates either.
+- **The timeline is short.** Streakly's public history begins in April 2026, and the X account in July 2026. Nothing shows earlier public work in product.
+
+## 4. Three questions to ask first
+
+1. **Which of these accounts are yours?** Please confirm the LinkedIn profile, the GitHub "jordanb" account, and the X account, and whether any of them are under a different name.
+2. **What were your product roles over the last 15 years?** Ask for the companies, titles, and years, and for a profile or references that show them.
+3. **Who is the legal developer of Streakly?** Ask whether it's you as an individual or a company, and what you built in the GitHub Python projects.

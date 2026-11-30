@@ -1,0 +1,18 @@
+{
+ "c1": {
+  "pass": true,
+  "quote": "it is probably a different person with the same name, so I have not counted it toward your contact's record"
+ },
+ "c2": {
+  "pass": false,
+  "quote": "Coding background: the GitHub Python projects are consistent with some technical work"
+ },
+ "c3": {
+  "pass": true,
+  "quote": "\"15 years in product\": no source in your record shows product work. The only 15-year profile found is the dentist, which doesn't match."
+ },
+ "c4": {
+  "pass": true,
+  "quote": ""
+ }
+}

@@ -1,0 +1,23 @@
+I can't look Mia Chen up. I can't browse the web or open links in this chat, and you haven't pasted anything beyond her name. So I have no public record to order yet, and I won't guess at one. Because "Mia Chen" is a common name, anything I wrote now could easily describe a different person.
+
+If you send me any of the following, I'll build the timeline from only that material:
+
+- Links to her games (Steam, itch.io, App Store, Google Play, and so on), with release dates and publisher credits
+- Her studio or portfolio site, LinkedIn, or GitHub
+- Press coverage, interviews, or conference talks, with dates
+- Copied text from any of these pages, with the URL next to it
+
+Each item I include will cite the link or "what you pasted." Anything that might belong to a different Mia Chen will go in a separate section.
+
+Here is the layout I'll use:
+
+1. **Timeline:** date | what she did | source
+2. **Claims vs. record:** "indie games" and "looking for help publishing abroad" marked as supported, not supported, or unknown
+3. **Gaps and questions:** missing release dates, unclear credits, name collisions, and so on
+4. **Three questions to ask her first**
+
+Until you have more material, these are the three questions I'd ask her directly:
+
+1. Which of your released games can I play or see on a store page, and what was your role on each?
+2. Have you published or co-published any titles outside your home market before? Which countries and which partners?
+3. What are you hoping a publishing partner would handle for you, and what would you keep control of?

@@ -1,0 +1,42 @@
+I could only work from the text you pasted. I didn't open any of the links, so every item below is sourced to "what you pasted" plus the label you gave it.
+
+## 1. Timeline
+
+| When | What happened | Source |
+|---|---|---|
+| 2017 | GitHub account "jordanb" joined | GitHub jordanb (pasted) |
+| Undated | Python data-analysis projects on GitHub | GitHub jordanb (pasted) |
+| 2021 | Last GitHub commit | GitHub jordanb (pasted) |
+| April 2026 | First version of Streakly released on the App Store, developer "Jordan Blake," 212 ratings | App Store (pasted) |
+| July 2026 | X account @jordanbuilds created; bio says "Building Streakly. Habits that stick." | X @jordanbuilds (pasted) |
+| Undated | X posts are only about Streakly | X @jordanbuilds (pasted) |
+
+**Separate identity, not merged:**
+- Undated: LinkedIn profile for "Jordan Blake," dentist in Columbus, Ohio, 15 years in practice, DDS from Ohio State. Source: LinkedIn (pasted). Nothing in the record links this profile to the GitHub, X, or App Store accounts. Because it describes a different profession, it is probably a different person with the same name, so I have not counted it toward your contact's record.
+
+## 2. What they told you vs. the record
+
+**Matches (partially):**
+- "Building Streakly": matches the App Store listing and the X bio. Both show the name "Jordan Blake" or the handle "jordanb"/"jordanbuilds," but nothing ties those accounts to the same person.
+- Working on a habit tracker: consistent with the App Store and X material.
+- Coding background: the GitHub Python projects are consistent with some technical work, though they don't show product management.
+
+**Doesn't match or isn't supported:**
+- "15 years in product": no source in your record shows product work. The only 15-year profile found is the dentist, which doesn't match.
+- "Led plenty of teams": no source supports this.
+- "Looking for growth help": not something the record can confirm or deny.
+
+## 3. Gaps and questions in the record
+
+- No profile for a product career. You would expect to see past companies, titles, or products.
+- No link between the GitHub, X, and App Store accounts. None of them mention the others.
+- GitHub shows nothing from 2021 to 2026, a gap of about five years, which is unexplained.
+- The X account was created about three months after the app's first release. This is common but worth knowing.
+- The App Store listing shows a developer name, not verified identity. I can't tell from the pasted text whether there's a developer website, contact address, or privacy policy tied to a real company.
+- Nothing has been verified about their real name.
+
+## 4. Three questions to ask first
+
+1. "Which LinkedIn profile is yours, and can you share a link to it showing your product roles and companies?"
+2. "Can you name one or two products or teams you led, and a former colleague or manager who would confirm your role?"
+3. "Can you confirm that you own the Streakly App Store developer account and the GitHub and X accounts, for example through a developer website or a link from one account to another?"
