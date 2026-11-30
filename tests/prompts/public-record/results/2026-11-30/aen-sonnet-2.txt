@@ -1,0 +1,48 @@
+I haven't opened any links. Everything below comes only from what you pasted, and "unknown" means the pasted material doesn't say.
+
+## 1. Timeline
+
+**Likely about the Streakly builder (consistent with what they told you):**
+
+| When | What | Source |
+|---|---|---|
+| April 2026 | First version of Streakly released on the App Store, developer listed as "Jordan Blake" | What you pasted [App Store] |
+| Unknown date | Streakly has 212 ratings. The date of the count is unknown. | What you pasted [App Store] |
+| July 2026 | X account @jordanbuilds created. Bio: "Building Streakly. Habits that stick." Posts only about Streakly. | What you pasted [X] |
+
+The X account shows no full name in what you pasted. It links to Streakly by its bio, not by name.
+
+**Listed separately because it may be a different person:**
+
+| When | What | Source |
+|---|---|---|
+| Unknown dates (about 15 years in practice) | "Jordan Blake," dentist in Columbus, Ohio. DDS, Ohio State University. | What you pasted [LinkedIn] |
+| Joined 2017, last commit 2021 | GitHub "jordanb": a few Python data-analysis projects. No full name and no links to other accounts. | What you pasted [GitHub] |
+
+- **LinkedIn:** Nothing you pasted connects this profile to Streakly or to product work. It could be the same person with a very different career, or a different Jordan Blake.
+- **GitHub:** Nothing ties this account to your Jordan Blake. I can't attribute it to them.
+
+## 2. What they told you vs. the record
+
+| Their claim | Match? | Notes |
+|---|---|---|
+| Building a habit-tracker app, Streakly | **Matches** | App Store (developer name) and X bio. The "habit tracker" description is only loosely supported by "Habits that stick." |
+| "Lately" building it | **Matches** | Dates are April 2026 and July 2026. |
+| 15 years in product | **Not supported** | The only 15-year item is the LinkedIn dentist profile. No product roles, employers, or dates appear anywhere. |
+| Led plenty of teams | **Unknown** | Nothing pasted mentions teams, employers, or management. |
+| Looking for growth help | **Unknown** | There's no public evidence either way. The only traction signal is 212 ratings, undated. |
+
+## 3. Gaps and questions in the record
+
+- **Identity:** I can't tell whether the LinkedIn dentist is your Jordan Blake. If it is, "15 years in product" conflicts with "15 years in practice." If it isn't, there is no product-career record at all.
+- **No work history:** No employers, titles, products shipped, or team sizes appear anywhere.
+- **Streakly traction is thin and undated:** I don't know the downloads, retention, revenue, or when the 212 ratings accumulated. The app is about 7 months old.
+- **X account:** It was created three months after the app launched. It has no full name and posts only about Streakly, so it gives no history.
+- **GitHub:** The account has no name and no cross-links, and it has been inactive since 2021.
+- **Provenance:** I don't know how you found these links, or whether any of them came from Jordan.
+
+## 4. First three questions to ask
+
+1. **"Where did your 15 years in product happen?"** Ask for companies, titles, dates, a LinkedIn or other profile that shows it, and one person who can speak to the teams you led. Also ask directly whether the Columbus dentist profile is theirs.
+2. **"What has Streakly achieved so far?"** Ask for downloads, retention, revenue, and what growth channels they've already tried, with results.
+3. **"What exactly do you want from a growth person?"** Ask about scope, goals for the first 90 days, the arrangement (paid, equity, contract), and who else is on the team.

@@ -1,0 +1,5 @@
+MSG=我叫 Jordan Blake，做了 15 年产品，带过很多团队，最近在做一个习惯打卡 App，叫 Streakly，想找人一起做增长。
+INFO=【领英】Jordan Blake，牙医，美国俄亥俄州哥伦布市，执业 15 年，Ohio State University 牙医学博士。
+【X 账号 @jordanbuilds】2026 年 7 月注册。简介：“Building Streakly. Habits that stick.” 只发 Streakly 的内容。
+【App Store】Streakly，开发者 Jordan Blake，第一个版本 2026 年 4 月上线，212 个评分。
+【GitHub jordanb】2017 年注册，有几个 Python 数据分析项目，最近一次提交是 2021 年。资料里没有写姓名全称，也没有链接到其他账号。

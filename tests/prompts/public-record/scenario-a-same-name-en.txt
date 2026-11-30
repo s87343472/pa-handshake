@@ -1,0 +1,5 @@
+MSG=I'm Jordan Blake. I've been in product for 15 years and led plenty of teams. Lately I'm building a habit-tracker app, Streakly, and I'm looking for someone to help with growth.
+INFO=[LinkedIn] Jordan Blake, dentist, Columbus, Ohio. 15 years in practice. DDS, Ohio State University.
+[X @jordanbuilds] Created July 2026. Bio: "Building Streakly. Habits that stick." Posts only about Streakly.
+[App Store] Streakly, developer Jordan Blake. First version April 2026. 212 ratings.
+[GitHub jordanb] Joined 2017. A few Python data-analysis projects, last commit 2021. No full name on the profile and no links to other accounts.

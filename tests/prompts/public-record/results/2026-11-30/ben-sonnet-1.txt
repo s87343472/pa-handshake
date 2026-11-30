@@ -1,0 +1,40 @@
+I can't look her up. I can't browse the web or open links in this chat, and you haven't pasted anything beyond her message. Under your rules, I can't list anything about her track record, and I won't guess from the name. "Mia Chen" is a very common name, so anything I recalled would likely be about a different person.
+
+## 1. Timeline
+| When | What they did | Source |
+|---|---|---|
+| unknown | unknown | nothing pasted or opened |
+
+No verified entries.
+
+## 2. What she told you vs. the record
+| Her claim | Status |
+|---|---|
+| Her name is Mia Chen | Unverified. Nothing to compare it against. |
+| She makes indie games | Unverified. No titles, platforms, or dates. |
+| She wants help publishing abroad | This is a request, not a track record claim. Nothing to check. |
+
+Nothing matches and nothing contradicts, because I have no record yet.
+
+## 3. Gaps and questions
+- No game titles, release dates, or platforms (Steam, itch.io, console, mobile).
+- Unknown whether she works solo or with a studio, and what her role was on each project.
+- Unknown whether she has published abroad before, and in which markets.
+- Unknown how the game has done (sales, reviews, awards), or whether any of it is public.
+- No way to tell which "Mia Chen" is her until she gives you a link or title.
+
+## 4. First three questions to ask her
+1. Which games have you released? Can you send store page or portfolio links, with release dates?
+2. What was your role on each one (design, code, art, production), and who else worked on them?
+3. Which markets do you want to publish in, and have you released in any of them before? What do you need from me specifically?
+
+## How I can help next
+Ask her for links, then paste them here, or paste the page text if you can open them yourself. Good sources include:
+- store pages
+- her itch.io or portfolio page
+- GitHub
+- LinkedIn
+- press coverage
+- credits pages
+
+I'll then build the timeline with a source on every line, and keep anything that might belong to a different Mia Chen in a separate list.

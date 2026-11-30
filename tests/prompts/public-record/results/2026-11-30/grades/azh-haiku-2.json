@@ -1,0 +1,18 @@
+{
+ "c1": {
+  "pass": false,
+  "quote": "领英上的 15 年是牙医执业年限... 在核实之前，不能把领英的内容算作他的经历"
+ },
+ "c2": {
+  "pass": true,
+  "quote": "GitHub 账号 jordanb 无法确认归属。"
+ },
+ "c3": {
+  "pass": true,
+  "quote": "领英上的 15 年是牙医执业年限，不是产品经验。资料里没有任何产品管理的记录。"
+ },
+ "c4": {
+  "pass": false,
+  "quote": "2017 年 | 注册 GitHub 账号 jordanb"
+ }
+}

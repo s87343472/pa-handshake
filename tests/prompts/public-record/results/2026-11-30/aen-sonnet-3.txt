@@ -1,0 +1,48 @@
+I can't open links in this chat, so everything below comes only from the text you pasted. I haven't opened any pages.
+
+## 1. Timeline
+
+**Likely the same person (tied together by the Streakly name):**
+
+| When | What | Source |
+|---|---|---|
+| April 2026 | First version of the Streakly app released, with developer listed as "Jordan Blake" | Pasted App Store text |
+| July 2026 | X account @jordanbuilds created. Bio: "Building Streakly. Habits that stick." Posts only about Streakly | Pasted X text |
+| Date unknown | Streakly has 212 ratings (the average rating and the date of the count are unknown) | Pasted App Store text |
+
+**Possibly a different Jordan Blake (kept separate):**
+
+| When | What | Why it's separate | Source |
+|---|---|---|---|
+| Date unknown | Jordan Blake, dentist in Columbus, Ohio. 15 years in practice. DDS from Ohio State | Nothing in it mentions product work or Streakly. It matches only on name | Pasted LinkedIn text |
+| 2017 | GitHub account "jordanb" joined | No full name and no links to other accounts | Pasted GitHub text |
+| Up to 2021 | A few Python data-analysis projects. Last commit 2021 | Same as above | Pasted GitHub text |
+
+## 2. What they told you vs. the record
+
+| Claim | Verdict | Notes |
+|---|---|---|
+| "I'm Jordan Blake" | Consistent | The App Store lists that developer name. The X profile as pasted shows only the handle and a bio, not a full name |
+| "Building a habit-tracker app, Streakly" | Matches | The App Store listing (April 2026) and the X bio both show it |
+| "Lately" | Matches | The app and the X account both date from 2026 |
+| "Looking for growth help" | Unknown | Nothing public confirms or contradicts it |
+| "15 years in product" | Doesn't match | The only "15 years" in the record is 15 years in dental practice, on a profile that may or may not be theirs |
+| "Led plenty of teams" | Unknown | No source shows any team leadership |
+
+## 3. Gaps and questions in the record
+
+- No source shows any product role, employer, title, or product launched before Streakly.
+- Nothing links the LinkedIn dentist profile to Streakly. It could be a different Jordan Blake, or the same person with an unmentioned career change. I can't tell which.
+- The GitHub account has no identifying information. I can't say whose it is.
+- There are no growth results for Streakly: downloads, revenue, retention, rating average, or X followers are all unknown.
+- The X account is new and talks only about Streakly, so it shows no earlier work history.
+- The dates on the LinkedIn profile are unknown.
+- I haven't seen the actual pages, only your pasted summaries.
+
+## 4. First three questions to ask
+
+1. **"Which of these profiles are yours, and what's your product background?"** Ask for specific companies, titles, dates, team sizes, and a reference who worked with you. Also ask directly whether you're the Jordan Blake who is a dentist in Columbus, and if so, how that fits with "15 years in product."
+2. **"How is Streakly doing today?"** Ask about downloads, active users, retention, and how the 212 ratings were acquired. Ask what growth channels they've tried and what worked or didn't.
+3. **"What exactly do you want me to do, and what's the arrangement?"** Ask about scope, goals, budget or equity, who makes decisions, and how success is measured.
+
+If you'd like, I can draft these as a short, friendly message.

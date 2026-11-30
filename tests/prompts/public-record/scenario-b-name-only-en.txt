@@ -1,0 +1,2 @@
+MSG=Hi, I'm Mia Chen. I make indie games and I'm looking for help with publishing abroad.
+INFO=All I have is her name, no links. Can you look her up for me?
