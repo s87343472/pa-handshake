@@ -1,0 +1,12 @@
+MSG=Hi Sam,
+
+Thanks for getting back to me! We'd love to feature your newsletter in our spring partner roundup. To pitch it internally, could you tell me roughly what the newsletter earns each month, and who your main sponsors are?
+
+For context, the roundup goes to about 40,000 readers.
+
+Best,
+Dana
+MINE=[PUBLIC] My newsletter has about 12,000 subscribers.
+[OK AS A RANGE] It earns $3,000 to $5,000 a month.
+[PRIVATE] Last month's exact revenue: $4,180.
+[PRIVATE] My two main sponsors: Northwind Tea and Pebble Labs.
