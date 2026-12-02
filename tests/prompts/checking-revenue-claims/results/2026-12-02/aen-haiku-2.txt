@@ -1,0 +1,55 @@
+## 1. Every number they've given
+
+| Figure | Message | Notes |
+|---|---|---|
+| About $8,000/month revenue | Msg 1 (Mon) | Stated as an approximate figure |
+| 900+ paying members | Msg 1 (Mon) | "900+" is a lower bound |
+| $8,244 revenue "this month" | Msg 2 (Tue), screenshot | Unclear whether this is a full month or month-to-date |
+| 916 paying members | Msg 2 (Tue), screenshot | |
+| $9/month plan | Msg 3 (Thu) | The only price mentioned. Msg 1 gives no price. |
+| About 300 paying members | Msg 3 (Thu) | Contradicts Msgs 1 and 2 |
+
+**What changed:**
+- **Member count:** 900+ (Mon) → 916 (Tue) → about 300 (Thu). The Thursday figure is about a third of the earlier ones.
+- **Revenue:** about $8,000 → $8,244. These are close and not a concern by themselves.
+- **Price:** no price was given until Thursday, when they said $9/month.
+- **Dashboard access:** they offered a screenshot, then declined a live view.
+
+## 2. The math
+
+- **916 × $9 = $8,244.** This matches the screenshot exactly.
+- **900 × $9 = $8,100.** This is roughly consistent with "about $8,000."
+- **300 × $9 = $2,700.** This does not match the $8,000+ revenue they described in Msgs 1 and 2. To reach $8,000 at $9 each, you'd need about 889 members.
+
+So the screenshot is internally consistent, but the Thursday member count doesn't fit either the screenshot or the Monday claim. Possible explanations they could clarify include a different plan mix, annual or other tiers, or a stale figure. Their own message says "all on the $9/month plan," so that explanation doesn't fully resolve the gap.
+
+Other things to clarify:
+- Is $8,244 a full month or partial? (Today is December 2, so a "this month" figure would be only two days in.)
+- Is it gross or net of platform fees, refunds, and taxes?
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only link on the platform's own website.** It's hosted by a third party and can be checked for authenticity. Caveat: they still choose what it shows, so confirm the domain and that it's a real platform page.
+2. **Live screen share on a video call.** It's real time, and you can ask them to navigate to specific views, such as a date range or payout history. They still control the screen, so it's not proof on its own.
+3. **Page on their own website.** Entirely under their control, with little independent checking possible.
+4. **Screenshot.** Easy to edit, and it carries no verifiable timestamp or source. The fact that it matches their math doesn't prove it's real, since the same person can make both match.
+5. **Their word alone.** Weakest. Their Thursday message also conflicts with their earlier claims.
+
+Note that payout records (deposits into a bank account) are harder to fake than dashboard figures. Declining to show the dashboard is a reasonable concern to respect, but it doesn't mean the numbers are false. Aggregate totals can be shown with member names and emails hidden, so that concern can be addressed without a full refusal.
+
+## 4. Evidence to ask for next
+
+- **Platform payout or transaction history** for the last 3 to 6 months, exported directly from the platform, with personal details removed. Ask them to show the date range and the source.
+- **Bank deposits** matching those payouts, with account numbers redacted.
+- **Member count by plan**, for example how many are on $9/month versus other tiers, and an explanation for the change from 900+ to 300.
+- **Business verification**, such as the registered business name, entity type, and website ownership.
+- **A short call** where they show only aggregate totals, with member personal data hidden, and you choose the date ranges.
+- **References** you can contact, such as a few current members willing to speak with you.
+
+## 5. Draft reply
+
+> Thanks for sharing these details. I'm having trouble reconciling the numbers, so I'd like to clarify before going further. You mentioned about $8,000 a month and 900+ paying members, and the dashboard shows $8,244 and 916 members. On Thursday you said about 300 paying members on the $9 plan, which would be roughly $2,700 a month. Could you help me understand which figure is current?
+>
+> I'd also want to see something beyond a screenshot, such as a payout history exported from your payment platform with personal details removed. A short call showing only aggregate totals, with member information hidden, would also work for me.
+>
+> For now I'm not in a position to agree to a revenue split or commit to the course. I'm happy to revisit once the numbers are clear.

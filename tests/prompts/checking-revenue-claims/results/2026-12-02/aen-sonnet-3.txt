@@ -1,0 +1,54 @@
+## 1. Every number, by message
+
+| Message | Number | Detail |
+|---|---|---|
+| 1 (Mon) | ~$8,000/month | Revenue claim |
+| 1 | 900+ | Paying members |
+| 1 | 2 years | Age of the community |
+| 1 | 50/50 | Proposed revenue split on the new course |
+| 1 | 2 months | Full focus required from you |
+| 2 (Tue) | $8,244 | "Revenue this month" (screenshot) |
+| 2 | 916 | "Paying members" (screenshot) |
+| 3 (Thu) | ~300 | Paying members "right now" |
+| 3 | $9/month | Single plan, "all" members |
+
+**What changed:** paying members went from 900+ (Mon) to 916 (Tue) to about 300 (Thu). Revenue stayed near $8,000-$8,244. The price first appeared in Message 3, only after you asked how members pay.
+
+## 2. The math
+
+- 916 × $9 = $8,244. This matches the screenshot exactly.
+- 900 × $9 = $8,100, which fits "about $8,000."
+- 300 × $9 = $2,700, about a third of the claimed revenue.
+
+Messages 1 and 2 agree with each other and with a $9 price. Message 3 contradicts both. If there are about 300 members at $9, revenue is about $2,700, not $8,000. If revenue is $8,000+, there must be about 900 members. They can't both be true.
+
+I can't tell from the messages which is right. It could be a typo or a mix-up, such as 300 being a different group like new members or one cohort. But it's a three-fold gap on the central fact of the deal, and it needs an explanation.
+
+## 3. Evidence, strongest to weakest
+
+1. **Live dashboard on a video call.** This is hard to fake in real time, especially if you choose what they click on. The weakness is that a demo or secondary account could be used, so you should direct the navigation.
+2. **Read-only link on the platform's own site.** This is strong if you reach the platform's domain by typing it yourself, not by trusting the link they send. A lookalike domain is the risk.
+3. **A page on their own website.** They control it completely, so it only shows what they want to show.
+4. **Screenshot.** It's easy to edit or fabricate. Here it also conflicts with their later message.
+5. **Their word.** It's the weakest, and it has already shifted once.
+
+## 4. What to ask for next
+
+- **A written explanation of 900+/916 versus ~300.** Their answer tells you a lot.
+- **A live screen share where you pick the pages**, such as monthly revenue over the last 12 months and active subscriptions by plan. These pages don't show member names or emails, so the privacy concern doesn't apply to them. Their privacy worry is reasonable for a member list, but it doesn't explain the mismatch or prevent showing aggregate pages.
+- **Whether the platform offers a verified or shareable stats view.** Find the platform's site yourself instead of using a link they send.
+- **A third party who can confirm the numbers**, such as their accountant or bookkeeper on a call, or a past collaborator you find and contact on your own.
+
+Also, the 50/50 split applies to the new course, not the existing community. The existing numbers matter mainly as a proxy for the audience the course would reach, so ask how they'd market it to that audience. Don't commit two months of full-time work before the numbers are verified and the terms are in writing.
+
+## 5. Do the numbers add up?
+
+Messages 1 and 2 are consistent with each other and with a $9 price. That part holds together. Message 3 breaks it. Until that's explained and verified live, I wouldn't treat the $8,000 figure as established, but I also wouldn't conclude it's false.
+
+## Draft reply
+
+> Hi [Name], thanks for the details, I'm interested in the idea. Before going further, I want to make sure I understand the numbers. Earlier you mentioned 900+ paying members (and the screenshot showed 916), but your last message said about 300 on the $9 plan. Could you clarify which is right?
+>
+> I understand not wanting to show member info. On next week's call, could you share just the revenue and subscription-count pages, which don't show member details, so I can see the current picture? Once I have a clear view of the numbers, I'm happy to talk through how a collaboration might work.
+>
+> Thanks!

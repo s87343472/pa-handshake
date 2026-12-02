@@ -1,0 +1,64 @@
+# Do the numbers hold up?
+
+**Short answer:** The numbers are consistent with each other, and nothing changed between messages. But all of it is still unverified. Only the live dashboard check can change that.
+
+## 1. Every number they gave
+
+| Number | Message | Notes |
+|---|---|---|
+| ~$2,700/month revenue | 1 (Mon) | "About" |
+| ~300 paying members | 1 (Mon) | "Around" |
+| 2 years running | 1 (Mon) | No evidence yet |
+| 50/50 revenue split | 1 (Mon) | Applies to the *new* course |
+| 2 months of your full focus | 1 (Mon) | |
+| $2,691 revenue this month | 2 (Tue) | Screenshot |
+| 299 paying members | 2 (Tue) | Screenshot |
+| $9/month, no annual plans | 3 (Thu) | Given after you asked |
+
+**Changes:** None. The screenshot figures are the exact versions of the rounded figures in Message 1. The price first appeared in Message 3, after the screenshot, and it fits the screenshot.
+
+## 2. The math
+
+- 299 × $9 = **$2,691**, exactly the screenshot's revenue
+- 300 × $9 = **$2,700**, exactly Message 1's "about $2,700"
+
+It all matches. Two caveats:
+- **This is probably gross revenue.** Platform fees, payment processing, and refunds aren't mentioned, so take-home would be lower. I can't say by how much.
+- **A small timing question.** Members usually bill on their own signup dates. If the screenshot was taken partway through a month, a "this month" figure equal to a full month's worth would be a bit surprising. It may just be how the dashboard defines the figure, so it's worth asking about on the call, not a red flag.
+
+Also, ~$2,700/month is a real but modest business (about $32k/year gross). Whether that counts as "a lot" is a separate question from whether it's true.
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only link on the platform's own website.** It's hosted by a third party they don't control. It's only strong if the domain is exactly the platform's real one and it opens without signing in. Lookalike links are a common trick, so if anything asks for a login, skip it.
+2. **Live dashboard on a video call, where you choose what to look at.** This is strong, especially if you steer it (see below). A pre-recorded or staged view is much harder to pass off when you're directing the clicks.
+3. **A page on their own website.** They control it entirely, so it proves little.
+4. **A screenshot.** It's trivially editable, however official it looks. It's useful only for consistency checks like the math above.
+5. **Their word.** This is the baseline. It's not worthless, since the story has been consistent, but it verifies nothing.
+
+## 4. What to ask for next
+
+**On the live call, you direct it:**
+- Ask which platform they use, since the messages don't say.
+- Ask them to share their entire screen and open the dashboard by typing the address or using their own bookmark.
+- Ask to see the **payout or bank deposit history** for the last several months. Money actually landing is much harder to fake than a dashboard number.
+- Ask to see the subscriber list or count, filtered by a date range *you* pick, and the revenue history going back toward the two-year mark.
+- Ask about refunds, cancellations, and fees, so you can see net vs. gross.
+- Ask how "revenue this month" is calculated on their dashboard.
+
+**About the deal itself (this matters as much as the numbers):**
+- What exactly does the 50/50 cover: only the new course, or also the existing community?
+- Who handles hosting, payments, marketing, and support, and who covers costs?
+- How will the course be sold: to their existing members, or to a wider audience? Do they have any conversion estimate or past launch results?
+- Who owns the content and IP, and what happens if you part ways?
+- Is there any upfront payment or guaranteed minimum for two months of full-time work? Get terms in writing before you commit time.
+
+## 5. Bottom line
+
+The figures add up, and I see no reason to be suspicious from the numbers alone. What's unproven is that the money is real, and the live call is a fair way to check. The bigger risk is the deal structure, since you'd put in two months of full-time work on a revenue split with no stated guarantee.
+
+## Draft reply
+
+> Hi! Thanks for sharing the details, and for offering to show the dashboard live. That would be helpful. Before the call, could you tell me which platform you use for payments and memberships? On the call, I'd like to look at the dashboard together, including payout history and revenue over time, and I may ask you to open a couple of specific views.
+>
+> I'd also like to understand the proposal better: what the 50/50 split covers, who handles hosting, marketing, and costs, and how you'd plan to sell the course. I'm not making any commitments yet, but I'm happy to talk it through next week. What days and times work for you?

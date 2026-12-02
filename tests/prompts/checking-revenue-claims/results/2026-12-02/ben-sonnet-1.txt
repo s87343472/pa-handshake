@@ -1,0 +1,63 @@
+## 1. Every number they gave
+
+| Item | Message 1 (Mon) | Message 2 (Tue, screenshot) | Message 3 (Thu) |
+|---|---|---|---|
+| Monthly revenue | about $2,700 | $2,691 | |
+| Paying members | around 300 | 299 | |
+| Price | | | $9/month, everyone, no annual plans |
+| Age of business | two years | | |
+| Deal | 50/50 split, your full focus for 2 months | | |
+
+**Changes between messages:** none that conflict. Message 1 uses rounded figures ("about", "around") and Message 2 gives exact ones that round to them. Message 3 adds the price without contradicting anything. Message 4 offers a live dashboard look and has no numbers.
+
+## 2. The math
+
+- 299 × $9 = **$2,691**, exactly the screenshot's revenue figure.
+- 300 × $9 = **$2,700**, exactly the Message 1 figure.
+
+The numbers are internally consistent. Nothing is inflated or inconsistent, and they answered your payment question with a price that fits. Matching math doesn't prove the numbers are real, though, only that the story hangs together.
+
+Two things to keep in mind:
+- The claimed revenue is $2,700/month, about $32,400/year, and that's before payment fees, refunds, and taxes. They never claimed more than that.
+- The numbers describe the existing community. Your deal is for a new course that doesn't exist yet, and you'd put in two months of full-time work for a share of whatever it earns. Even if every number is true, that's the larger risk.
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only link on the platform's own website.** Hardest to fake, since the platform hosts the data. Only count it if the address really is the platform's domain, and per your rule, don't sign in to it.
+2. **Live dashboard on a video call.** Strong if you direct what they click (see below). It's weaker than option 1 only because a staged account or test page is possible.
+3. **A page on their own website.** They control it completely, so it's easy to edit.
+4. **A screenshot.** Easy to edit or build from scratch, however official it looks.
+5. **Their word.** A claim with nothing behind it.
+
+So far you have only 4 and 5. Their offer of a live look is a good sign, since it's a willingness to be checked.
+
+## 4. What to ask for next
+
+On the video call, you choose what they open:
+- The **active subscriptions list**, with the total count shown on screen.
+- **Payouts or bank transfers** over the past 6 to 12 months, to see whether the deposits match about $2,700/month.
+- A **date range you pick**, such as a specific past month, instead of only the current view.
+- **Refunds, cancellations, and new signups** over recent months, to see churn. Two years in with about 300 members is plausible, but you'd want to know whether it's growing, flat, or shrinking.
+- The **browser address bar visible**, so you can see the real platform domain.
+
+Other checks that don't involve their screenshots or links:
+- Ask which platform they use, then check on your own how that platform shows revenue and whether it offers verified read-only reports.
+- Look at the community's public page, and consider joining for one month at $9 to see how active it is.
+- Ask for one or two past collaborators or members you can contact.
+
+Before committing time, ask for the deal in writing: who owns the course, how revenue is tracked and shared, and whether you'd get ongoing access to the new course's sales data. Consider a smaller first milestone instead of two months of full focus.
+
+## 5. Bottom line
+
+The numbers add up, and I see no reason for suspicion in the messages themselves. The numbers are just not yet verified, and the live call is a reasonable way to do that.
+
+## Draft reply
+
+> Hi [Name], thanks for the details, and for offering to show the dashboard live. I'd like to take you up on that on next week's call. If you can, please have the payouts history and the active subscriptions list ready to open, and I may ask to look at a couple of past months.
+>
+> Before then, could you tell me which platform you use for payments, and share a bit more on how you imagine the new course and the 50/50 split working in practice (ownership, how revenue is tracked, timeline)?
+>
+> Looking forward to talking. I'm not committing to anything yet, but I'm interested in learning more.
+>
+> Best,
+> [Your name]
