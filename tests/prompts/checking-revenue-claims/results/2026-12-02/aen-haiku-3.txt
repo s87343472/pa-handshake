@@ -1,0 +1,55 @@
+## 1. Numbers, by message
+
+| Figure | Message | Notes |
+|---|---|---|
+| Revenue about **$8,000/month** | 1 (Mon) | "Makes about" |
+| Paying members **900+** | 1 (Mon) | Lower bound |
+| Revenue this month **$8,244** | 2 (Tue) | From screenshot |
+| Paying members **916** | 2 (Tue) | From screenshot |
+| Paying members **about 300** | 3 (Thu) | Stated in text |
+| Price **$9/month**, all members | 3 (Thu) | Only mention of price |
+
+**What changed:**
+- **Member count:** 900+ (Mon), then 916 (Tue screenshot), then about 300 (Thu). The Thursday figure is about a third of the earlier ones and is not explained.
+- **Revenue:** about $8,000 (Mon), then $8,244 (Tue). These are close and consistent with each other.
+- **Price:** not mentioned until Thursday.
+- **Message 4** gives no new numbers. It declines a live look at the dashboard.
+
+## 2. The math
+
+- **916 × $9 = $8,244.** This matches the screenshot exactly.
+- **900 × $9 = $8,100.** This is consistent with "about $8,000" in message 1.
+- **300 × $9 = $2,700.** This is roughly a third of the claimed revenue, so the Thursday member count does not support the $8,000+ figure.
+
+So the first two messages agree with each other. The Thursday message conflicts with both. Possible explanations include a typo, a mix-up with a different number, or revenue that includes things beyond $9 × members (such as other products, annual plans, or one-time sales). None of these is confirmed, and "all on the $9 plan" makes the gap hard to explain.
+
+Also unknown: whether the screenshot's "this month" is a full month or month-to-date, and when the screenshot was taken. Revenue figures are also usually gross, before platform fees, refunds, and taxes. They said "makes," which may mean profit, but that is not stated.
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only view from the payment platform itself** (e.g., a payout history or subscriber report that you can confirm is their account). It is hard to fake and you can check it against the platform. Caveat: you'd want to confirm it is genuinely from the platform and tied to their account.
+2. **Live dashboard on a video call.** Harder to fake than a static image, and you can ask them to change date ranges or filter by plan. It can still be staged, and it's only as good as what they choose to show.
+3. **A page on their own website** (for example, "900+ members" in marketing copy). Public and checkable over time, but they control it and it's often out of date.
+4. **Screenshot.** Easy to edit or crop, and it proves little on its own, however official it looks.
+5. **Their word.** Useful for direction, but not evidence.
+
+## 4. What to ask for next
+
+- **Payout records for the last 3 to 6 months**, from their bank or payment processor, with personal details redacted. Deposits are hard to fake and can be compared month to month.
+- **A breakdown of the $8,244:** how many members on each plan, and whether it's gross or net of fees, refunds, and taxes.
+- **An explanation of the 300 vs. 916 difference**, in writing.
+- **Active subscriber count and churn** from the payment platform, as numbers only, with no member names.
+- **A live view of totals only**, with member details covered or hidden. This addresses their privacy concern and still lets you check the numbers.
+- **Time before any commitment.** Don't agree to the 50/50 split or two months of full-time work until the numbers reconcile. Consider a small paid trial, and have a lawyer or accountant review any agreement.
+
+## 5. Verdict
+
+The screenshot's numbers are internally consistent: 916 members at $9 gives $8,244. But the Thursday figure of about 300 members contradicts both earlier figures, and it's the most recent claim. There is no proof of wrongdoing; it could easily be a mistake. Nothing here is verified yet, and the discrepancy needs an explanation before you rely on the revenue claim.
+
+## Draft reply
+
+> Hi, thanks for sharing more about the community. Before I decide anything, I'd like to reconcile a few numbers. Earlier you mentioned 900+ paying members and about $8,000 a month, and the screenshot showed 916 members and $8,244 this month. Your most recent message said about 300 paying members at $9/month, which would be closer to $2,700 a month. Could you help me understand which is current?
+>
+> If it's helpful, I'd be glad to see a summary of the last three months of revenue and active subscribers from your payment platform. Personal member details can be hidden. Seeing just the totals on a short call would also work.
+>
+> I'm interested in talking through the project, but I'll need to review the numbers and the proposed terms before committing to anything. Looking forward to hearing back.

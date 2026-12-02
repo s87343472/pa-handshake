@@ -1,0 +1,51 @@
+# Do their numbers hold up?
+
+## 1. Every number, by message
+
+| Message | Members | Price | Revenue | Other |
+|---|---|---|---|---|
+| 1 (Mon) | "900+" paying | not stated | "about $8,000/month" | 2 years in; 50/50 split; your full focus for 2 months |
+| 2 (Tue, screenshot) | 916 | not stated | $8,244 "this month" | |
+| 3 (Thu) | "about 300" paying, "right now" | $9/month, one plan | not stated | |
+| 4 (Thu) | none | none | none | Declines a live dashboard view, citing member privacy |
+
+**What changed:** the paying member count went from 900+ to 916 to about 300. Messages 1 and 2 agree with each other. Message 3 is the odd one out. The price only appeared in message 3.
+
+## 2. The math
+
+- **916 × $9 = $8,244.** This matches the screenshot's revenue exactly.
+- **900 × $9 = $8,100.** This fits "about $8,000."
+- **300 × $9 = $2,700/month.** That's about a third of the claimed revenue.
+
+So messages 1 and 2 add up with a $9 price. Message 3 doesn't add up with either of them. It could be an innocent slip, such as 300 for 900, but only they can say. A "$8,244" that is exactly 916 × $9 is also what a clean single-plan business would show, so it isn't a red flag by itself. It just isn't proof, since a fabricated number could be built the same way.
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only link on the platform's own website.** This is strong if it really is the platform's real domain and doesn't need you to sign in. It's hard for them to alter, but check the domain carefully, since lookalike sites exist.
+2. **Live dashboard on a video call.** This is strong if you choose what they click, such as the revenue and subscriber summary and a date range. It's weaker if they only scroll what they prepared.
+3. **A page on their own website.** They control it, so it proves little.
+4. **A screenshot.** It's easy to edit or build, and it's already clashing with message 3.
+5. **Their word.** This is the weakest, and in this case it contradicts itself.
+
+## 4. What to ask for next (no screenshots, no sign-ins)
+
+- **Ask them to explain 916 vs. about 300** in writing. A clear, specific answer, like "typo, I meant 900," is a good sign. A vague one isn't.
+- **Offer a privacy-friendly live view.** Their privacy concern is reasonable, but the revenue and subscriber-count summary pages usually don't show member names. Say you only need those pages, and that you'll pick the date range.
+- **Ask which platform they use** and what the real billing setup is (monthly only, or annual plans too).
+- **If they offer a read-only link,** only open it if it's on the platform's real domain and doesn't ask for a login.
+- **Ask how the 50/50 split would work:** what it covers (just the new course, or the community too), how revenue would be reported to you, and whether you'd get a right to check the figures.
+- **Protect yourself on the ask itself.** Two months of full focus is a big commitment. Consider holding off on starting until you've seen the live numbers, or starting with a small, defined piece of work.
+
+## 5. Bottom line
+
+The first two messages are consistent with each other and with a $9 plan, and I see no reason to call them fake. One thing doesn't add up: the "about 300 members" in message 3 would mean roughly $2,700/month, not $8,000. Declining a live view isn't damning on its own, but it means the best check hasn't happened yet. Until the 300 vs. 916 gap is explained and you've seen something live, treat the revenue as unverified rather than false.
+
+## Draft reply
+
+> Hi [name], thanks for the details, and I'm glad to keep talking. One thing I'd like to clear up first: you mentioned 900+ members earlier, then about 300 on the $9 plan. Could you tell me which is right?
+>
+> I understand wanting to protect your members' privacy. I don't need to see any member info. On our call, could you just pull up the revenue and subscriber summary pages for a minute? Since this would involve a big time commitment on my side, I'd like to be comfortable with the numbers first.
+>
+> Could you also tell me how you'd picture the 50/50 split working, including what it covers and how revenue would be reported? Once we've covered that, I'll be in a better position to decide on next steps.
+>
+> Thanks!

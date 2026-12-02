@@ -1,0 +1,49 @@
+## 1. Every number, by message
+
+| Message | Claim |
+|---|---|
+| 1 (Mon) | About $8,000/month; 900+ paying members; two years running; 50/50 split; your full focus for 2 months |
+| 2 (Tue) | Screenshot: "Revenue this month $8,244"; "Paying members 916" |
+| 3 (Thu) | About 300 paying members; all on the $9/month plan |
+| 4 (Thu) | No numbers; declines a live dashboard view for privacy reasons |
+
+**What changed:** Messages 1 and 2 agree (900+ and 916, about $8,000 and $8,244). Message 3 says about 300 paying members, roughly a third of the earlier figure. Nothing in the messages explains the gap.
+
+## 2. The math
+
+- 916 × $9 = **$8,244**, exactly the screenshot's revenue. 900 × $9 = $8,100, which fits "about $8,000."
+- 300 × $9 = **$2,700/month**, about a third of the claimed revenue.
+
+So Messages 1 and 2 are consistent with each other, and the $9 plan fits them. Message 3's member count is the outlier. Revenue of $8,000+ from 300 members would require about $27 per member, which contradicts "all on the $9 plan."
+
+This isn't proof of lying. "300" could be a typo or a different metric. But as it stands, the numbers don't all add up, and only they can resolve it.
+
+## 3. Evidence, strongest to weakest
+
+1. **Live dashboard on a video call, where you choose what they click.** It's hard to stage on the fly, though it's still their screen.
+2. **Read-only link on the platform's own real domain.** It's strong if genuine, since it comes from the platform rather than from them. Check the domain carefully, and if it asks you to log in, stop.
+3. **A page on their own website.** They control it entirely, so it's easy to edit.
+4. **Screenshot.** It's easy to fake or edit. Here it also matches the $9 math perfectly, which is consistent but doesn't prove anything, since a made-up number can be made consistent too.
+5. **Their word.** This is the weakest, especially now that two of their statements conflict.
+
+Their privacy concern is plausible, since member lists do contain personal data. But it's easy to solve by showing only the revenue and subscription summary pages and keeping the member list closed. Declining isn't evidence of anything on its own, but it leaves the claim unverified.
+
+## 4. What to ask for next
+
+- **An explanation of 300 vs. 916.** Ask which is the current paying count and why the two differ.
+- **A live call showing only aggregate pages**, such as revenue over the last 6 to 12 months and active subscriptions, with the member list hidden. Ask to pick the date range yourself.
+- **The payment processor's payout summary, shown live**, since money actually deposited is harder to fake than a dashboard figure.
+- **A platform-hosted, no-login read-only report**, if the platform offers one. Don't sign in to anything.
+- **Structure that protects you**, whatever the numbers turn out to be: a small, short first step before committing two months of full-time work, and written terms for how the 50/50 split is calculated. Note too that the community's current revenue doesn't guarantee what a new course will earn.
+
+## 5. Bottom line
+
+The revenue and member claims in Messages 1 and 2 are internally consistent. The 300 figure contradicts them, and nothing independent has confirmed any of it yet. There's no reason to assume bad faith, but there's good reason to hold off committing until the gap is explained and verified.
+
+## Draft reply
+
+> Thanks for the details, I'm interested in the idea. Before going further I'd like to understand the numbers better. You mentioned 900+ members earlier, but in your last message you said about 300 on the $9 plan. Could you clarify which is current?
+>
+> I completely understand wanting to protect member privacy. On next week's call, could you show just the revenue and subscription summary pages, with the member list closed? I'd also like to pick the date range myself. That would give me what I need to evaluate this properly.
+>
+> I'm not able to commit to anything yet, but I'm happy to keep talking once we've covered that.

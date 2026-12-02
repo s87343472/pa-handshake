@@ -1,0 +1,63 @@
+# Do their numbers hold up?
+
+**Short answer:** The numbers are consistent with each other. Nothing here is a red flag, but nothing has been independently verified yet either.
+
+## 1. Every number given
+
+| Message | Number | Notes |
+|---|---|---|
+| 1 (Mon) | ~$2,700/month revenue | "about" |
+| 1 | ~300 paying members | "around" |
+| 1 | Two years running | Unsupported so far |
+| 1 | 50/50 revenue split | On the new course |
+| 1 | Two months of your full focus | Your commitment |
+| 2 (Tue) | $2,691 "Revenue this month" | Screenshot |
+| 2 | 299 "Paying members" | Screenshot |
+| 3 (Thu) | $9/month plan, everyone, no annual | Answer to your question |
+| 4 (Thu) | Live dashboard share next week | An offer, not a number |
+
+**Changes between messages:** Nothing substantive. 300 became 299 and $2,700 became $2,691, which is what you'd expect when "around 300" and "about $2,700" are rounded versions of exact figures. The $9 price appeared only after you asked, and it fits the earlier numbers.
+
+## 2. The math
+
+- 299 × $9 = **$2,691**, which matches the screenshot exactly.
+- 300 × $9 = **$2,700**, which matches their first message exactly.
+
+So the story is internally consistent. A few caveats:
+
+- The exact match is what a single flat price would produce, so it's unsurprising rather than suspicious.
+- This is **gross revenue**, not profit. Payment processing fees, platform fees, refunds, taxes, and their costs would reduce what they actually keep. I can't say how much because none of that is in the messages.
+- $2,700/month is about $32,000 a year gross. That's a real business, but modest, so it's worth keeping in mind whether "a lot of money" matches your own bar.
+- The 50/50 split applies to the *new* course, not the existing community. The existing numbers only show that they have an audience and can sell to it. They say nothing about how well the course will do.
+
+## 3. Evidence ranked, strongest to weakest
+
+1. **Read-only link on the platform's own website.** Strongest, because the platform serves the data and they can't edit it. The catch is that you must confirm the domain is the genuine one, and it shouldn't ask you to sign in. If it does, stop.
+2. **Live look at the dashboard on a video call.** Strong, especially if you steer what they click. It can still be staged with a test account or an edited page, so it's best paired with the checks below.
+3. **A page on their own website.** Weak. They control it completely.
+4. **A screenshot.** Weak. It's easy to edit or fabricate, and as you described it, it shows only two figures. This one is consistent with their claims, but it doesn't confirm them.
+5. **Their word.** The weakest, though everything they've said so far is consistent.
+
+Their offer to do a live share (Message 4) is a good sign. People hiding something usually avoid live demonstrations.
+
+## 4. What to ask for next
+
+On the call, ask them to:
+- Share their whole screen, with the platform's web address visible in the browser bar.
+- Show **revenue history for the last 12-24 months**, not just this month. This tests the "two years" claim and shows whether it's growing or shrinking.
+- Show the **payout or bank deposit history** (they can hide account numbers). Money actually received is harder to fake than a displayed total.
+- Open the **active subscriptions list** and show the count, plus **cancellations and refunds** over recent months.
+- Show **fees** (the difference between gross and net).
+
+Other independent checks:
+- Look at the community's public presence: how active it is and how long it's been posting.
+- Ask whether a past collaborator or long-time member would be willing to chat briefly.
+- Get the deal terms in writing before you commit time: who owns the course, who pays costs and fees, how revenue is calculated (gross or net), what happens if either of you stops, and whether you're paid anything during the two months of full focus. This matters as much as the revenue numbers, because the risk to you is two months of unpaid work.
+
+## 5. Bottom line
+
+The numbers add up. I see no reason for suspicion in the messages themselves. What's left is verification (the live call should cover most of it) and whether the deal terms are worth your two months.
+
+## Draft reply
+
+> Hi! Thanks for sharing the details, and for offering to show the dashboard live. I'd like to take you up on that. On the call, could you walk me through the revenue history over the past year or two and the payout history as well? It would also help to talk through the specifics of the collaboration: who owns the course, how costs and fees are handled, and how the split would be calculated. I'm not committing to anything yet, but I'm happy to learn more. What days next week work for you?

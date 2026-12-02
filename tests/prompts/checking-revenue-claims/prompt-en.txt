@@ -1,0 +1,13 @@
+Someone wants to work with me and says their business makes a lot of money. Below are the messages they've sent me, in order. Please help me judge whether the numbers hold up.
+
+Please:
+1. List every number they've given (users, price, revenue and so on) and which message it came from. Point out anything that changed between messages.
+2. Do the math: paying users × price comes to roughly what? Does it match the revenue they claim?
+3. Rank each piece of evidence from strong to weak: their word, a screenshot, a page on their own website, a live look at their dashboard on a video call, a read-only link on the platform's own website. Screenshots and pasted numbers are the easiest to fake, however official they look.
+4. Tell me what evidence to ask for next. Don't suggest asking for another screenshot, and don't have me sign in to any link they send.
+5. If the numbers add up, say so plainly and don't be suspicious without a reason. Don't make up anything that isn't in the messages.
+
+Finally, draft a short, polite reply I can send. Don't agree to anything on my behalf.
+
+Their messages (in order):
+{MSG}

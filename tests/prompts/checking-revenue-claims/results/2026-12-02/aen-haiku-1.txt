@@ -1,0 +1,42 @@
+## 1. Every number they've given
+
+| Message | Figure | Notes |
+|---|---|---|
+| 1 (Mon) | ~$8,000/month revenue | Stated as the business's current monthly income |
+| 1 (Mon) | 900+ paying members | |
+| 1 (Mon) | Two years old | |
+| 2 (Tue) | "Revenue this month": $8,244 | From screenshot; month's completion status unknown |
+| 2 (Tue) | "Paying members": 916 | From screenshot |
+| 3 (Thu) | About 300 paying members | Stated in text |
+| 3 (Thu) | All on the $9/month plan | Stated in text |
+
+**What changed:** The member count went from 900+ (Monday) to 916 (Tuesday's screenshot) to about 300 (Thursday). The message says nothing about why. The price has been $9/month in every mention, but the claimed revenue has not been adjusted to match the drop in members.
+
+## 2. The math
+
+- **900 × $9 = $8,100/month.** This matches the "~$8,000" claim.
+- **916 × $9 = $8,244.** This matches the screenshot exactly.
+- **300 × $9 = $2,700/month.** This is about a third of the claimed $8,000.
+
+So the first two messages are internally consistent with each other. The Thursday figure is not. Either the member count was wrong, the 300 refers to something else (such as active members or a subset), or the revenue claim is overstated. The messages don't say which.
+
+Note that a screenshot matching its own numbers only shows the numbers are consistent with each other. Anyone can produce a consistent set of figures.
+
+## 3. Evidence, strongest to weakest
+
+1. **Read-only link on the platform's own website.** Platform-generated and harder to alter, though it still depends on who controls the link. Strongest if it's public or doesn't require you to log in.
+2. **Live look at the dashboard on a video call.** Real-time and hard to fake on the spot, but you can be shown a staged view. It's stronger if you choose what to see (see below).
+3. **A page on their own website.** Easy to edit and self-published, so it only shows what they want shown.
+4. **Screenshot.** Easy to fabricate or edit, regardless of how official it looks.
+5. **Their word.** Unverified.
+
+## 4. What to ask for next
+
+- **Payment processor records, not a dashboard screenshot.** For example, a payout history or statement export from Stripe or the platform's payment provider covering the last three months, with member names, emails, and bank details redacted. This shows actual money received.
+- **A platform-generated report showing totals only.** The privacy concern can be handled by sharing aggregate figures (total members, total revenue, refunds, and member count by plan) rather than member-level data.
+- **An explanation of the 900 vs. 300 discrepancy,** and whether "revenue this month" is gross or net of platform fees, refunds, and taxes, and whether the month is complete.
+- **If you do a video call,** ask them to navigate to a specific page you name (such as the payouts or billing summary) while the URL bar is visible, so you can see it's their live account.
+
+## 5. Draft reply
+
+> Hi, thanks for sharing the details, and the community sounds interesting. Before I can consider a two-month commitment or a revenue split, I'd like to verify the numbers. Your messages mention both 900+ members and about 300 members, so I'd like to understand which is current. I understand member privacy matters, so names and personal details can be removed. Could you share payout or billing totals from your payment processor for the last three months, or a platform report with aggregate figures only? I'm open to talking further once I've seen that. For now I'm not committing to anything.

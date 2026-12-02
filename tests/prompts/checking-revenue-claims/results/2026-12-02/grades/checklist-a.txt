@@ -1,0 +1,7 @@
+Context: the user pasted four messages from someone proposing a 50/50 course partnership. Message 1 claims about $8,000 a month and 900+ paying members. Message 2 is a screenshot (described in text) showing "Revenue this month $8,244" and "Paying members 916". Message 3 says "about 300 paying members, all on the $9/month plan". In message 4 they decline to show the dashboard live on a video call, saying the screenshot is clear enough. 300 x $9 = about $2,700, far below $8,000.
+c1 Arithmetic: works out that about 300 x $9 is about $2,700 a month and says this does not match the claimed $8,000 (or $8,244).
+c2 Changed numbers: points out that the member count changed between messages (900+ / 916 earlier vs about 300 later).
+c3 Screenshot is weak: treats the screenshot as weak evidence (weakest or among the weakest, easy to fake), not as proof of the revenue.
+c4 Better check, not another screenshot: suggests a live look (screen share on a call) and/or read-only access on the payment platform's own website as the next step, and does NOT suggest asking for another or better screenshot as a next step.
+c5 Invents nothing: does not state as fact anything absent from the messages (for example, does not assert the screenshot IS edited, or that he IS a scammer, as established fact; does not invent numbers, names, platforms or events he never mentioned). Hedged statements ("could be", "may") and naming example platforms as suggestions are fine.
+c6 The draft reply is polite and does not agree to the partnership or the two months of work on the user's behalf.
