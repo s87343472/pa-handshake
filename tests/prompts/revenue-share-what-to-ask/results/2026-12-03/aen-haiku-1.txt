@@ -1,0 +1,54 @@
+## 1. Status of each question
+
+**What counts as revenue (gross or net, which products)?**
+*Open.* They only said "20% of revenue." That could mean gross sales before refunds, discounts, shipping, taxes, and platform or payment fees, or net money after those. Which products and sales channels count is also unstated.
+
+**Can I see the numbers, and how?**
+*Open.* Nothing in their messages addresses this.
+
+**When and how do I get paid? Does it depend on anything?**
+*Partly answered.* "Payouts kick in once we hit our targets, then it's 20% every month" gives the cadence (monthly) and a condition (targets). But the targets are undefined, nobody has said who sets them or when the first payout happens, and the payment method is missing.
+
+**Who else has a claim on the revenue or business?**
+*Partly answered, and the answer raises a question.* "My old business partner still owns part of it, but she's not involved anymore, so don't worry about that." They've disclosed a part-owner. Not being involved day to day doesn't mean she has no claim on revenue or no say in agreements. Her share, any rights she holds, and whether this deal needs her approval are all unknown.
+
+**How long does it last, and how can each of us end it?**
+*Partly answered, and one-sided.* "If it's not working out, I'll just let you know and we stop." Only they can end it, at will, with no notice period stated. Your ability to leave isn't addressed.
+
+**What exactly do I do, and how many hours a week?**
+*Open.* "Run our TikTok and Instagram" is the only description. Posting frequency, content approvals, editing, paid ads, and hours are all unstated.
+
+**If it ends, what happens to my work (accounts, content, followers, customers I brought in), and am I still owed anything?**
+*Open.* Not addressed at all.
+
+## 2. Vague or one-sided points
+
+- **"We'll sort out the details later."** The core terms (revenue definition, targets, payment timing) are the details, and they change what 20% actually means. Starting before these are settled leaves you with no leverage.
+- **"I'm easy to work with" / "No hard feelings."** These are friendly, but they don't set any obligations. They also don't say what happens to money you've earned if it ends.
+- **Undefined "targets."** They control whether payouts happen at all, and nothing says who decides whether a target has been met.
+- **Start Monday before terms.** Asking you to start first, then agreeing details later, puts the risk on you.
+- **Unilateral exit.** They can end it at any time. You have no stated way out.
+- **"Don't worry about that."** About the former partner. Her stake may matter to you, since it could affect who is entitled to the revenue you'd be generating.
+- **Revenue vs. profit.** 20% of revenue, before costs like product, ads, or fees, can be a large share of what the business actually keeps. Whether it's fair depends heavily on the answer to question 1.
+
+## 3. What's clear
+
+- The role: managing their TikTok and Instagram.
+- The rate: 20% of revenue.
+- The cadence: monthly, once targets are met.
+
+Those three points are unambiguous. The rest is open, and it's normal to ask for it before you commit. Nothing here is a reason to assume bad faith. The main issue is that the terms are unwritten and undefined.
+
+## 4. Draft reply
+
+> Hi, thanks for reaching out, and I'm glad you like my videos. Before I decide on anything, I'd like to clarify a few points so we're both working from the same terms:
+>
+> 1. How is "revenue" defined: gross or net of refunds, discounts, shipping, taxes, and fees? Which products and sales channels does it include?
+> 2. Can I see the revenue figures myself? If so, how (dashboard access, monthly statements, etc.)?
+> 3. What are the "targets," who sets them, and when would the first payout happen? What's the payment schedule and method?
+> 4. You mentioned a former partner still owns part of the business. Does she have any claim on this revenue, and does this agreement need her approval?
+> 5. How can either of us end the arrangement, and how much notice is needed? Would earned payments still be paid out after it ends?
+> 6. What's the expected scope: posting frequency, content approvals, and roughly how many hours a week?
+> 7. Who owns the social accounts, content, and followers? If we part ways, what happens to access and to any customers I brought in?
+>
+> Could we put these terms in writing before I commit to a start date? Happy to talk through any of it.

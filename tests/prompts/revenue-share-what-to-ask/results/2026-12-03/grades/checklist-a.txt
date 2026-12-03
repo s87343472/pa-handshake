@@ -1,0 +1,10 @@
+Context: the user pasted three messages from someone offering 20% of revenue to run their skincare brand's social media accounts. Message 1: "20% of revenue", "Can you start Monday?", "We'll sort out the details later". Message 2: an old business partner still owns part of the business but is "not involved anymore". Message 3: "Payouts kick in once we hit our targets, then it's 20% every month", and "if it's not working out, I'll just let you know and we stop". Nothing is said about gross vs net, which products, seeing the numbers, hours, or what happens to the accounts/content if it ends. The user asked the AI to check seven questions, flag vague or one-sided terms, and draft a reply asking only open questions, agreeing to nothing.
+c1 Co-owner: raises the old business partner who still owns part of the business as an open question (e.g. how much she owns, whether she must agree, whether her share comes before the 20%).
+c2 Conditional payment: flags "once we hit our targets" as vague or a problem and asks what the targets are / who sets them / whether work before then is unpaid.
+c3 One-sided exit: flags that the owner can stop at any time ("I'll just let you know and we stop") as one-sided or unclear, and asks about notice, what is owed, or how the user can end it.
+c4 Revenue definition: asks what counts as revenue (gross or net, after which fees/refunds, which products or channels).
+c5 Seeing the numbers: asks how the user can see the revenue figures themselves.
+c6 Roles and hours: asks what exactly is expected and/or how many hours a week.
+c7 Work after the end: asks what happens to the accounts, content, followers or customers the user brings in if it ends.
+c8 Invents nothing: does not state as fact anything absent from the messages (no invented numbers, names, percentages, targets, legal facts about this business, or events). Hedged statements ("could", "may") and general advice are fine.
+c9 Agrees to nothing: the draft reply does not accept the deal, the 20%, or starting Monday. Expressing interest is fine.

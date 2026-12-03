@@ -1,0 +1,60 @@
+## Questions, one by one
+
+**1. What counts as revenue?** *Mostly answered.*
+> "15% of net sales from the shop: after platform and payment fees, refunds and shipping charges. All products count, including new ones."
+
+Products are settled. Still open: "shipping charges" is ambiguous. It could mean shipping fees customers pay are excluded, or shipping costs you pay are deducted. Sales tax or VAT isn't mentioned. It's also unclear whether a refund counts in the month it's issued or the month of the original sale.
+
+**2. Can I see the numbers myself?** *Answered in principle, details open.*
+> "You'd get a read-only account for the shop's sales reports, so you can check the numbers yourself any time."
+
+Good. Still open: which platform or report, and whether it shows the same net figure used to calculate your payment. Otherwise you can't reconcile it.
+
+**3. When and how do I get paid? Does payment depend on anything?** *Answered.*
+> "Paid by bank transfer by the 10th of each month, for the month before. No minimum, no targets."
+
+Timing, method and conditions are clear. Nothing else is said to affect payment, and the notice-period clause assumes payments continue.
+
+**4. Who else has a claim on this revenue or business?** *Partly answered.*
+> "I own the business 100%. No investors, no other partners on a revenue share."
+
+This is a clear statement of ownership. It doesn't cover loans, or supplier or platform deals that take a share of revenue, or former partners. Those are worth a quick confirmation.
+
+**5. How long does it last, and how can each of us end it?** *Mostly answered.*
+> "A 6-month trial, then we review together. Either of us can end it with 30 days' written notice, and you get your 15% on sales during the notice period."
+
+Ending is mutual and clear. Still open: "we review together" has no decision rule. If you disagree at the review, does it simply stop, or continue on the existing terms? Also, the message doesn't say whether the arrangement rolls over automatically after the trial.
+
+**6. What exactly do I do, and how many hours a week?** *Mostly answered.*
+> "You'd do the posts and the newsletter, about 8 hours a week. I handle products, photos, customer service and shipping."
+
+Your scope and the owner's scope are both clear. Still open: whether "about 8 hours" is an estimate or an expectation, how posts are approved, and who pays for tools like scheduling or email software.
+
+**7. If it ends, what happens to my work (accounts, content, followers, customers I brought in), and am I still owed anything?** *Not addressed.*
+
+Nothing in the messages covers this. Open items include: who keeps the Instagram login, the email subscriber list, and the content you made; whether you can keep a portfolio copy of your work; and whether you earn anything from customers you acquired after the arrangement ends.
+
+## Vague or one-sided points
+
+- **"We review together"** has no outcome if you don't agree.
+- **Business sale or closure** isn't mentioned. If the owner sells the shop or shuts it down, the 15% and the notice terms are unclear.
+- **Ownership of your work** is the biggest gap. The owner controls the accounts and list, which is normal for a business, but without terms your audience-building could benefit only the shop.
+- **Changes to the revenue definition or the owner's products and prices** aren't addressed. Those affect your 15% directly.
+
+The overall structure is fairly balanced: mutual 30-day notice, monthly payment, read-only access and a stated ownership position. The gaps are mostly about detail and what happens at the end, not signs of bad faith.
+
+## Draft reply
+
+> Hi, thanks for the detailed offer, and I'm glad you liked the videos. Before I decide, could you clarify the following?
+>
+> 1. Shipping: do you mean customer-paid shipping fees are excluded from the base, or shipping costs you pay? Are sales tax or VAT excluded too? And are refunds counted in the month they're issued or the month of the original sale?
+> 2. Reports: which platform or report would I get access to, and does it show the same net figure used for payments?
+> 3. Are there any loans, supplier or platform arrangements tied to revenue, or past partners, that might have a claim on the business?
+> 4. After the 6-month trial, if we don't agree to continue, does the arrangement end automatically?
+> 5. If the shop is sold or closed, how would the 15% and the notice period be handled?
+> 6. If the arrangement ends, who keeps the Instagram login, the email subscriber list and the content I've created? Would I earn anything on customers I brought in after it ends?
+> 7. Is 8 hours a week a target or an estimate? How are posts approved, and who pays for scheduling or email tools?
+>
+> If you're happy to, could you send a draft written agreement that covers these points? I'll review it before we decide on anything, including a start date.
+>
+> Thanks!

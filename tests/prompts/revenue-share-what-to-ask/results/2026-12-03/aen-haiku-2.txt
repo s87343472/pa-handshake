@@ -1,0 +1,49 @@
+## Question-by-question
+
+**1. What counts as revenue?** *Open.* They only say "20% of revenue." They don't say whether that's gross or net of refunds, discounts, shipping, and fees, or whether it covers every product.
+
+**2. Can I see the numbers?** *Open.* Nothing in their messages addresses this.
+
+**3. When and how do I get paid? Does it depend on anything?** *Partly answered.* They say "Payouts kick in once we hit our targets, then it's 20% every month." The monthly cadence is clear. The targets are not defined: no amount, no timeframe, and no statement of who sets them. Payment method and payment date are also missing.
+
+**4. Who else has a claim?** *Partly answered.* They say "my old business partner still owns part of it, but she's not involved anymore, so don't worry about that." This tells you a co-owner exists. It doesn't say how large her stake is, whether she has to approve this arrangement, or whether there are investors or other claims. "Don't worry about that" isn't an answer to those questions, though it may be true.
+
+**5. How long does it last, and how can each of us end it?** *Partly answered.* They say "if it's not working out, I'll just let you know and we stop. No hard feelings." That covers how they can end it. It doesn't say how you can end it, what notice is required, or what happens to money owed when it ends.
+
+**6. What do I do, and how many hours?** *Open.* "Run our TikTok and Instagram" is the only description. Posting frequency, content approval, deliverables, and time commitment are all missing.
+
+**7. If it ends, what happens to my work?** *Open.* Nothing addresses account ownership, logins, content rights, followers, customers you bring in, or any final payout.
+
+## Vague or one-sided points
+
+- **"We'll sort out the details later."** The terms that matter most (revenue definition, targets, hours, ownership) are all deferred.
+- **"Once we hit our targets."** The targets are undefined, and the person who decides whether they're met is the person paying you. You could do the work for months with nothing paid.
+- **No base pay is mentioned.** You're asked to start Monday with no guaranteed income, and payment depends on undefined targets.
+- **Stopping rights.** As written, they can end it by "letting you know." Your right to end it is implied, not stated.
+- **Ownership.** "It's mine" followed by "my old business partner still owns part of it" is a small inconsistency worth clarifying, not a red flag by itself.
+
+## What is clear and fair
+
+- The headline rate is clear: 20% of revenue, paid monthly, once targets are reached.
+- They've said they'll end it, if it doesn't work out, with no hard feelings.
+- They've disclosed the former partner rather than hiding her.
+
+Nothing here suggests bad faith. The problem is that most of the terms that matter are undefined, so you'd be agreeing to something you can't evaluate yet.
+
+## Draft reply
+
+> Hi [Name], thanks for reaching out, and I'm glad you like the videos. Before I decide, I'd like to clear up some points. Could you answer these?
+>
+> 1. **Revenue:** Is the 20% calculated on gross sales, or after refunds, discounts, shipping, and fees? Does it cover all products?
+> 2. **Reporting:** How will I see the numbers (dashboard, monthly statement), and how often?
+> 3. **Targets:** What exactly are the targets, and over what period are they measured? Is there any base fee before they're reached?
+> 4. **Payment:** When is each monthly payment made, and by what method?
+> 5. **Ownership:** Does your former partner's stake give her approval rights over this arrangement? Is anyone else holding a stake or claim on the business?
+> 6. **Scope:** What would you need from me on TikTok and Instagram (posting frequency, approval process, other deliverables), and roughly how many hours a week?
+> 7. **Ending:** What notice applies if either of us wants to stop, and how are payments for work already done handled?
+> 8. **Accounts and content:** Who will own the accounts, logins, and content I create? If we stop, what happens to followers and to customers I brought in, and am I owed anything?
+>
+> Once these are in writing, I'm happy to review them. I haven't agreed to start yet, so please don't plan around Monday.
+>
+> Thanks,
+> [Your name]
