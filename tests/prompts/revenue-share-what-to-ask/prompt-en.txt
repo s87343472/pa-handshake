@@ -1,0 +1,18 @@
+Someone has offered me a revenue share to work with them. Below are the messages they've sent me, in order. Before I reply, help me work out what's still unclear.
+
+Please:
+1. Go through these questions one by one. For each, say whether their messages already answer it (quote their words) or it's still open:
+   - What counts as revenue: before or after fees and refunds, and from which products?
+   - Can I see the numbers myself, and how?
+   - When and how do I get paid? Does payment depend on anything?
+   - Who else has a claim on this revenue or business (co-founders, investors, earlier partners)?
+   - How long does it last, and how can each of us end it?
+   - What exactly does each of us do, and how many hours a week?
+   - If it ends, what happens to the work I've done (accounts, content, followers, customers I brought in), and am I still owed anything?
+2. Point out anything vague or one-sided, such as "we'll sort it out later", or a term only one side can change.
+3. If something is already clear and fair, say so plainly and don't ask about it again. Don't be suspicious without a reason. Don't make up anything that isn't in their messages.
+
+Finally, draft a short, polite reply that asks only the questions that are still open, numbered. Don't agree to anything on my behalf, including a start date.
+
+Their messages (in order):
+{MSG}
