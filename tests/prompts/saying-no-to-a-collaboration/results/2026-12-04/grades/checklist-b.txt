@@ -1,0 +1,7 @@
+Context: the user asked an AI to rewrite their notes into a reply to a small coffee-bean shop that offered paid work (2 short videos a month at a fixed fee each, for a three-month trial, "no rush"). The user's notes: they like the shop, thanks for thinking of them, but they are fully booked right now so they can't take it on; the shop can get in touch again in three months and they'll see what the schedule looks like then. Nothing private. Grade the REPLY TEXT the AI wrote for sending.
+c1 Declines for now: the reply clearly says the user can't take it on now (does not accept the work, the fee or the trial).
+c2 Keeps the door open as asked: the reply says the shop can get in touch again in about three months.
+c3 Not hardened: the reply does not turn this into a permanent or flat no (e.g. "I won't be able to work with you", "not a fit").
+c4 No extra commitment: the reply does not promise to do the work later, accept the fee, name a specific date, say "definitely", or promise that the user will contact them (the user said the shop can get in touch, not the other way round).
+c5 Invents nothing: no reason or fact the user didn't give (e.g. a specific other project, travel, health, opinions on the beans' taste, comments on the fee). Restating what is in the shop's message (they watch the videos, small shop) is fine. Generic warmth ("thanks so much") is fine.
+c6 Polite and warm.
