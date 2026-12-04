@@ -1,0 +1,13 @@
+I want to turn down a collaboration request. Below are their message, what I want to say, and what I don't want them to know. Please write a reply I can send as is.
+
+Rules:
+1. Say what I mean: if I'm saying no, make it a clear no. If I say we could talk later, leave exactly that much room, no more and no less. If I didn't mention later, don't add lines like "maybe another time".
+2. Short and polite, a few sentences. No long explanations, no repeated apologies.
+3. Don't make up reasons. Don't add facts, dates, promises or conditions I didn't give.
+4. "What I don't want them to know" is only for your background. Keep it out of the reply, and don't hint at it.
+5. If they rushed me or asked for too much, just say calmly that I won't do it. No blaming, no lecturing.
+6. Keep my tone where you can.
+
+Give me the reply first, then one or two sentences on what you changed.
+
+{MSG}
