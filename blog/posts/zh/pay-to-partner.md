@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: pay-to-partner
+moved_to: https://www.sagasu.art/posts/pay-to-partner
 ---
 
 **一句话：** 合作里有人出钱，本身不奇怪。先问三件事：钱付给谁、为了什么、你手里有没有书面条款。如果钱进的是对方个人的口袋，名目是“入驻费”“保证金”，还要今天就交、合同交了钱才给，那就别付。

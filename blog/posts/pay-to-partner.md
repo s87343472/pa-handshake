@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/pay-to-partner
+moved_to: https://www.sagasu.art/posts/pay-to-partner-en
 ---
 
 **Short answer:** Money changing hands in a partnership isn't strange on its own. Ask three things: who the money goes to, what it buys, and what you have in writing. If it goes into one person's pocket, is called an "onboarding fee" or "deposit", must be paid today, and the contract only comes after you pay, don't pay.

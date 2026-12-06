@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: someone-wants-to-collaborate
+moved_to: https://www.sagasu.art/posts/someone-wants-to-collaborate
 ---
 
 **一句话：** 陌生人来找你合作，回复之前，把他的消息和你查到的信息贴给你常用的 AI，再附上下面这段话。几分钟后你会拿到四样东西：一个结论（值得回、小心回，还是别回），他说的每件事哪些查得到、哪些对不上，三个最该问他的问题，以及一段能直接发出去的回复。不用装任何东西。

@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: checking-revenue-claims
+moved_to: https://www.sagasu.art/posts/checking-revenue-claims
 ---
 
 **一句话：** 先算账，再看证据。

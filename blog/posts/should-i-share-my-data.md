@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/should-i-share-my-data
+moved_to: https://www.sagasu.art/posts/should-i-share-my-data-en
 ---
 
 **Short answer:** Don't refuse outright, and don't send everything. Go in this order:

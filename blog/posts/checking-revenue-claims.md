@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/checking-revenue-claims
+moved_to: https://www.sagasu.art/posts/checking-revenue-claims-en
 ---
 
 **Short answer:** Do the math, then weigh the proof.

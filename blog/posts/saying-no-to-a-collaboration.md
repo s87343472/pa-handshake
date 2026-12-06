@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/saying-no-to-a-collaboration
+moved_to: https://www.sagasu.art/posts/saying-no-to-a-collaboration-en
 ---
 
 **Short answer:** A good no does four things. It says no clearly. It gives a true reason or none. It doesn't say "maybe another time" unless you mean it. It doesn't explain your private life. A few sentences is enough.

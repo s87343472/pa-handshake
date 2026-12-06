@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/can-ai-check-someone
+moved_to: https://www.sagasu.art/posts/can-ai-check-someone-en
 ---
 
 **Short answer:** Partly. AI can do three things well: put the public information you found in date order, compare it with what the person told you, and spot what doesn't match or is missing. It can't see private records. In chats without web access, it can't even open links. The most common mistake is **mixing them up with someone who has the same name**. So you find the links, and your AI does the sorting and the comparing.
