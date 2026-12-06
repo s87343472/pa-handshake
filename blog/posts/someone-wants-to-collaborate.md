@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/someone-wants-to-collaborate
+moved_to: https://www.sagasu.art/posts/someone-wants-to-collaborate-en
 ---
 
 **Short answer:** Before you reply, paste their message and anything you found about them into the AI you already use, along with the prompt below. In a few minutes you get four things: a verdict (worth replying, reply with care, or skip it), which of their claims hold up, the three questions to ask first, and a short reply you can send as is. You don't need to install anything.

@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: can-ai-check-someone
+moved_to: https://www.sagasu.art/posts/can-ai-check-someone
 ---
 
 **一句话：** 能查一部分。AI 能做三件事：把你找到的公开信息按时间排好，对照对方跟你说的话，找出对不上的地方和空白。它查不了任何不公开的记录。在不能上网的聊天里，它连链接都打不开。最容易出错的地方是**把同名的另一个人当成他**。所以链接要你自己找，AI 负责整理和比对。

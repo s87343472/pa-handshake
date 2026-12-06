@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/pasting-messages-into-ai
+moved_to: https://www.sagasu.art/posts/pasting-messages-into-ai-en
 ---
 
 **Short answer:** Mostly, yes. Watch for two things:

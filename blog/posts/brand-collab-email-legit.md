@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/brand-collab-email-legit
+moved_to: https://www.sagasu.art/posts/brand-collab-email-legitimacy-check
 ---
 
 **Short answer:** Check the sender's address first, then confirm through the brand's official site or account, found yourself. Don't use the links in the email. If it asks you to sign in, send a code, pay "shipping" or open a zipped "contract", stop. On the other hand, an agency writing from its own domain can be real, if the brand's own site names that agency.

@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: should-i-share-my-data
+moved_to: https://www.sagasu.art/posts/should-i-share-my-data
 ---
 
 **一句话：** 不用一口回绝，也别急着全给。按这个顺序来：

@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: pasting-messages-into-ai
+moved_to: https://www.sagasu.art/posts/pasting-messages-into-ai
 ---
 
 **一句话：** 大多数时候没问题，但要防两件事：

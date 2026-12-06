@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: revenue-share-what-to-ask
+moved_to: https://www.sagasu.art/posts/revenue-share-what-to-ask
 ---
 
 **一句话：** 答应之前，先把这七件事问清楚：

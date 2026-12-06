@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: brand-collab-email-legit
+moved_to: https://www.sagasu.art/posts/brand-collab-email-legit
 ---
 
 **一句话：** 先看发件地址，再自己去品牌官网或官方账号核实，别点邮件里的链接。要你登录、要验证码、要你付“运费”、要你打开压缩包“合同”，出现任何一样都先停下。反过来，代理公司用自己的域名发信，只要品牌官网写明了这家代理，就可能是真的。

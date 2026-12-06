@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: zh
 translation: saying-no-to-a-collaboration
+moved_to: https://www.sagasu.art/posts/saying-no-to-a-collaboration
 ---
 
 **一句话：** 好的拒绝只做四件事：说清楚是不；理由要么是真的，要么不说；你不打算再谈，就不写“以后有机会”；私事不解释。几句话就够。

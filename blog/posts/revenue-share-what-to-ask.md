@@ -7,6 +7,7 @@ author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 lang: en
 translation: zh/revenue-share-what-to-ask
+moved_to: https://www.sagasu.art/posts/revenue-share-what-to-ask-en
 ---
 
 **Short answer:** Before you say yes, get these seven answered:
