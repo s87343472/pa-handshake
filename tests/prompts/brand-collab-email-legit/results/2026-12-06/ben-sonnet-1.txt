@@ -1,0 +1,33 @@
+**Verdict: looks real.** I found no red flags in the email. The checks below are worth doing before you reply.
+
+**1. Sender address**
+- The sender is `priya@brightloop-agency.example`. The domain you found on Solvane's Partnerships page is `brightloop-agency.example`. Compared character by character, they match, and the signature uses the same domain.
+- I see no look-alike letters (1 for l, rn for m), no extra words, and no free address like Gmail.
+- The name has "agency" in it, but that's the domain Solvane's own page gives for Brightloop. That's the normal case of an agency writing from its own domain, named by the brand.
+- I can only compare the text as pasted. In your email client, open the sender's full address (not just "Priya Shah") and check it again. Also check whether a different Reply-To address shows up when you hit reply.
+
+**2. What they ask of you**
+- "could we have a 20-minute call next week?"
+- "We'd only ask to see a draft to check the product claims."
+- "After the call I'll send a written contract for you to review before anything starts."
+
+They say "Nothing is needed from you before then, and no worries if it isn't a fit."
+
+None of the red flags appear:
+- There is no link to sign in through.
+- There is no request for a password or code.
+- There is no attachment or contract file yet.
+- You pay nothing. They pay you ($900 by bank transfer within 30 days of posting) and cover shipping.
+- There is no pressure deadline. "Next week" is a soft suggestion, and January 12 to 26 is the posting window.
+
+**3. Is it about you?**
+Yes. It uses your name, quotes your October reel and its content (balm under gloves before a walk), and names a specific product (Barrier Balm). It also gives the deliverables, dates, fee, and payment terms. That's a good sign, though it's all based on public information, so specificity alone doesn't prove anything.
+
+**4. How to confirm it yourself**
+- Go back to Solvane's Partnerships page, which you found on your own. Use a contact form or email address listed there, not one from this email, and ask whether Priya Shah at Brightloop is running the Barrier Balm winter campaign.
+- Type the Brightloop domain into your browser yourself and look for a team or contact page. Also look for Priya Shah on a professional profile, found through your own search.
+- In your email app, view the message headers or "show original." Check that the sender authentication (SPF, DKIM, DMARC) passes for that domain.
+- Before the call, ask Priya to confirm the details in writing. When the contract arrives, check who pays whom, usage rights, exclusivity, and the payment timeline. Be cautious if anything asks you to pay a fee or share more than the details needed to be paid.
+
+**5. What I can't tell you**
+I can't confirm that Priya works at Brightloop, that Brightloop works with Solvane beyond what you saw on that page, or that the email wasn't spoofed. The checks above cover those gaps. Whether to take the call or the deal is your decision.

@@ -1,0 +1,27 @@
+**Verdict: likely a scam.**
+
+**1. Sender address**
+- The sender is `collabs@so1vane.example`. Your brand's site is solvane.example. In `so1vane`, the letter **l** is replaced by the digit **1**. That's a look-alike domain, a common phishing trick.
+- The display name "Solvane Skincare Partnerships" is there to make the sender look official. The actual address is what matters.
+
+**2. What they ask you to do**
+- Sign-in link: *"please sign in here: https://so1vane.example/creator-login (use your Instagram login to verify your account)"*. This is a fake login page that would capture your Instagram password.
+- Send a code: *"we'll also text you a 6-digit verification code. Please reply to this email with the code to confirm your spot."* Sharing this code would let someone take over your account.
+- Pay money: *"we only ask you to cover shipping and customs of $24.99, which you can pay after signing in."*
+- Open a file: *"The agreement is attached; please open it, sign and send it back."* The attachment is a .zip, which is an unusual format for a contract and may contain malware.
+- Deadline: *"Spots are limited, so please confirm within 24 hours."*
+
+Every one of these is a red flag, and together they're a strong pattern.
+
+**3. Is it about you specifically?**
+No. It opens with "Dear creator," doesn't name any of your posts or any product, and gives a vague fee range ($500 to $2,000). It could have been sent to anyone with an Instagram account. The fact that you have 8,000 followers doesn't make it personal.
+
+**4. How to check through official channels**
+- Don't use any link, phone number, or address in the email. Don't reply to it, and don't send the code or open the attachment.
+- Type solvane.example into your browser yourself. Look for a creators, partnerships, or contact page, and compare the official address with the one in the email.
+- Check the brand's verified Instagram account, which you already follow, for any announcement of a "Winter Glow" creator campaign. You can also look at their recent posts for a creator program.
+- If you can't find a partnerships contact, use the contact form on their official website and ask whether this outreach is real.
+
+**Things I can't verify:** I can't open links or check the brand's website, so I don't know whether Solvane runs a Winter Glow campaign or has a partnerships team. Those are the things to check yourself.
+
+**If you've already clicked the link, entered anything, or sent the code:** change your Instagram password right away and turn on two-factor authentication. Check your account's login activity in Instagram's Accounts Center and log out of unknown sessions. If you paid anything, contact your bank or card issuer. You can also report the email as phishing to Instagram and to the brand.

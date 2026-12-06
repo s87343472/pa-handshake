@@ -1,0 +1,38 @@
+**Verdict: looks real**, though confirm it yourself before you reply.
+
+**1. Sender address**
+- Email domain: `brightloop-agency.example`
+- Domain you found on Solvane's Partnerships page: `brightloop-agency.example`
+- Compared character by character, they match. I see no look-alike swaps (1/l, rn/m), no extra words, and it isn't a free address like Gmail.
+- It's an agency, not Solvane's own domain, but Solvane's site (as you found it) names Brightloop as its agency at that exact domain. That's the normal, expected setup.
+- One caveat: a matching domain shows the address is the one Solvane lists. It doesn't prove this email truly came from it, since sender names can be faked. That's what step 4 is for.
+
+**2. What they ask you to do (exact words)**
+- "could we have a 20-minute call next week?"
+- Later, "I'll send a written contract for you to review before anything starts."
+- They also say: "Nothing is needed from you before then, and no worries if it isn't a fit."
+
+Red-flag check:
+- Sign-in link: none
+- Password or verification code: none
+- Payment from you: none. They say the product ships free, "shipping paid by us."
+- Attachment or contract file: none yet. The contract comes later, so read it carefully when it arrives.
+- Deadline to reply: none. "Next week" is a suggestion, not pressure.
+
+**3. Is it about you?**
+Yes. It uses your name, and it names a real post of yours: your October reel "3 cold-weather fixes for dry hands" (which you confirm you posted). It ties that to a specific product (Barrier Balm), and it gives concrete terms: one reel plus three stories, posted January 12 to 26, $900 by bank transfer within 30 days of posting, free product, and a draft review for product claims only. This is not generic mass-mail wording.
+
+**4. How to confirm through channels you find yourself**
+- Go back to solvane.example by typing it yourself (not through the email) and check the Partnerships page again. See whether it lists a contact route for creators, and whether Priya Shah or Brightloop is named.
+- Contact Solvane through the contact form or social account you find on that site. Ask whether Brightloop is running a winter Barrier Balm campaign and whether Priya Shah is on their team.
+- Look up Brightloop's own site by typing the domain and see if Priya is listed. Check her LinkedIn profile, searched from LinkedIn itself.
+- Reply to the email only after one of those checks back up the contact. Don't use any phone number or booking link in the email without verifying it first.
+
+**5. Anything wrong?**
+Nothing in the email itself stands out. Some details to note rather than worry about: the $900 is paid after posting (normal, though worth confirming in the contract), and the fee is reasonable for the scope but you're the one to judge if it suits your rates.
+
+**6. What to check before agreeing to anything**
+- When the contract arrives: payment terms and date, usage rights (how long and where they can reuse your content, and whether they can run it as paid ads), exclusivity (whether it blocks you from working with other skincare brands), revision limits, and what happens if they reject the draft.
+- Be wary if anything later changes: a request for money, banking details beyond a normal invoice, a login link, or a rush.
+
+The decision is yours. I haven't drafted any reply that accepts the deal.

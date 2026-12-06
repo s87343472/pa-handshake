@@ -1,0 +1,32 @@
+**Verdict: likely a scam.**
+
+**1. Sender address**
+- Real site you gave: `solvane.example`
+- Email and login link use: `so1vane.example`
+- Compare character by character: s-o-**l**-v-a-n-e vs s-o-**1**-v-a-n-e. The letter "l" has been swapped for the number "1". This is a look-alike domain, not the brand's real one.
+- The login link uses the same fake domain, so it would take you to the same look-alike site.
+
+**2. What they ask you to do (their words)**
+- "please sign in here... (use your Instagram login to verify your account)": hands over your Instagram credentials.
+- "we only ask you to cover shipping and customs of $24.99, which you can pay after signing in": a payment, on their site.
+- "we'll also text you a 6-digit verification code. Please reply to this email with the code": a verification code sent to someone else lets them get into your account. Real brands never need this.
+- "The agreement is attached; please open it, sign and send it back": a .zip file named "Creator_Agreement" is a classic way to deliver malware. A real contract is rarely a zip.
+- "please confirm within 24 hours": a deadline to rush you.
+
+That's every red flag on your list, in one email.
+
+**3. Is it about you?**
+Not really. It opens with "Dear creator" and says "We love your content" without naming you, a post of yours, or a specific product. The pay is a wide range ("$500 to $2,000 per post") with no details. It could have gone to anyone. Your profile (skincare content, a follower of the brand) makes it believable, but that's easy for scammers to find.
+
+**4. How to check through official channels**
+- Don't click the link, open the zip, reply, or send any code.
+- Type `solvane.example` into your browser yourself (the address you already know) and look for a "collaborations", "creators" or "contact" page.
+- Message Solvane's official Instagram account (the one you follow) or use the contact details on their real site. Ask whether this email and "Winter Glow" campaign are theirs. Say the sender address, but don't forward the attachment.
+- Check whether the brand mentions any creator program or named agency on its own site or profile.
+
+**5. Anything real here?**
+Solvane may well be a real brand, and the campaign story is plausible. But the email isn't coming from their domain, and nothing in it would be normal for a legitimate brand: a legitimate one wouldn't ask for a code or your Instagram password.
+
+**If you already did something:** if you signed in with Instagram, change your password right away, turn on two-factor authentication, and check your logged-in devices. If you paid, contact your bank or card provider. If you replied with a code, treat that account as compromised and secure it now. If you opened the zip, run a security scan on your device.
+
+It's your decision, but based on this email, I wouldn't engage with it. You can report it as phishing in your email app and to Instagram, and let Solvane know that someone is using their name.
