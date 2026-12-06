@@ -1,0 +1,39 @@
+**Verdict: likely a scam.**
+
+**1. Sender address**
+
+- The sender is `collabs@so1vane.example`. Your brand's site is `solvane.example`. The sender uses the digit **1** in place of the letter **l** ("so1vane" vs. "solvane"), a common look-alike trick.
+- The sign-in link also points to `so1vane.example`, not the brand's real domain.
+
+**2. What they ask you to do**
+
+Every red flag on your list appears in this email:
+
+- **Sign in through their link, with Instagram:** "please sign in here: https://so1vane.example/creator-login (use your Instagram login to verify your account)"
+- **Send a verification code:** "we'll also text you a 6-digit verification code. Please reply to this email with the code to confirm your spot."
+- **Pay something:** "we only ask you to cover shipping and customs of $24.99, which you can pay after signing in."
+- **Open an attachment:** "The agreement is attached; please open it, sign and send it back." The file is a `.zip`.
+- **Deadline:** "Spots are limited, so please confirm within 24 hours."
+
+Sending a verification code gives someone access to your account. Logging in with your Instagram credentials on an outside page can hand over your login. Both are the main ways these scams take accounts.
+
+**3. Is it about you specifically?**
+
+No. It opens with "Dear creator," doesn't mention your name, any post, or any specific content of yours, and gives only a vague pay range ($500 to $2,000). It reads like a mass email.
+
+**4. How to confirm it yourself**
+
+- **Don't use any link, number, or address from this email.** Type the brand's website into your browser yourself, or use a bookmark you already have.
+- **Look for a partnerships or creator page** on the real site. Check whether it mentions a "Winter Glow" campaign or an open creator program.
+- **Check the brand's official Instagram** for posts or stories about this campaign or about scam warnings.
+- **Use the contact details on the real website** to ask whether they sent this. Don't reply to the email.
+- **Search** for "Solvane" with words like "creator scam" or "collab scam" to see whether others have reported this.
+- **Don't open the zip file.**
+
+**Do this now, if you already did any of the above**
+
+- If you entered your Instagram login anywhere in this email's link, change your Instagram password immediately and turn on two-factor authentication. Check the "login activity" section for unfamiliar sessions.
+- If you sent a code to anyone, treat your account as compromised: change the password, log out other sessions, and report it through Instagram's help center.
+- If you paid anything, contact your payment provider about a dispute.
+
+I can't open links or check the website or domain registration from here, so the checks above are things you'd need to do yourself.

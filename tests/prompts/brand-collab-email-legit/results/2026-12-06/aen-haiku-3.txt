@@ -1,0 +1,33 @@
+**Verdict: likely a scam.**
+
+**1. Sender address**
+- The sender is `collabs@so1vane.example`. Your brand's site is `solvane.example`. The sender uses the digit **1** in place of the letter **l** ("so1vane"). That is a classic look-alike spelling.
+- The sign-in link also points to `so1vane.example`, so the lookalike domain is used throughout.
+- The sender is not a free address like Gmail, and the signature is just "Partnerships Team," with no named person.
+
+**2. What they ask you to do**
+- **Sign in through their link:** "please sign in here: https://so1vane.example/creator-login (use your Instagram login to verify your account)." This is a red flag. It asks for your Instagram login on a lookalike site.
+- **Send a verification code:** "we'll also text you a 6-digit verification code. Please reply to this email with the code to confirm your spot." Legitimate companies never ask you to pass along a code. This is how attackers take over accounts.
+- **Pay:** "we only ask you to cover shipping and customs of $24.99, which you can pay after signing in." This is a payment request.
+- **Open an attachment:** "The agreement is attached; please open it, sign and send it back." The file is a .zip, which is a red flag for malware.
+- **Deadline:** "please confirm within 24 hours."
+
+That's four or five red flags in one email.
+
+**3. Is it about you specifically?**
+Mostly no. "Dear creator" is generic, and there's no mention of a specific post, product, or detail about your account. The only personal-sounding line, "We love your content," could be sent to anyone. The fee range ($500 to $2,000 per post) is vague and not tied to a concrete brief.
+
+**4. How to confirm through official channels**
+- Don't use any link, phone number, or email from this message.
+- Type `solvane.example` into your browser yourself, or use a bookmark you already have. Look for an influencer, creator, or partnerships page, and check whether it mentions a "Winter Glow" campaign or an open creator program.
+- Check Solvane's Instagram profile (go there through the app's search, not this email). Look for posts or highlights about creator partnerships or any warning about scam emails.
+- If the site has a contact form or support address, use that to ask whether Partnerships has contacted you. Don't reply to this email.
+- Search for "Solvane scam" or "Solvane creator email" to see if others have reported the same message.
+
+**5. Something to note**
+I can't open links or check websites here, so I can't confirm whether Solvane runs a creator program. The lookalike domain and the verification-code request are enough to treat this as a scam, even if the brand is real.
+
+**What to do now**
+- Don't reply, don't open the .zip, and don't sign in through the link.
+- If you have already entered your Instagram login or a code anywhere, change your Instagram password now, turn on two-factor authentication, and check "Accounts Center" for unfamiliar logins or devices and log them out.
+- Report the email as phishing in your email app. You can also report it to Instagram and, if you want, forward it to Solvane's official support.

@@ -1,0 +1,28 @@
+**Verdict: likely a scam.**
+
+**1. Sender address**
+- Their real site, as you gave it: `solvane.example`
+- This email, in both the sender and the login link: `so1vane.example`
+
+The "l" in Solvane has been replaced with the number "1". That's a classic look-alike domain. It's not a free address and not a named agency, so nothing explains the difference.
+
+**2. What they ask you to do**
+- "please sign in here... (use your Instagram login to verify your account)": this is a credential-theft pattern.
+- "cover shipping and customs of $24.99, which you can pay after signing in": this is a payment request, and the "free" products aren't free.
+- "we'll also text you a 6-digit verification code. Please reply to this email with the code": this is the most dangerous ask. That code is usually what lets someone take over an account.
+- "The agreement is attached; please open it, sign and send it back": the file is a .zip, not a normal contract document. Don't open it.
+- "please confirm within 24 hours": this is a deadline meant to rush you.
+
+That is every red flag on your list.
+
+**3. Is it about you?**
+Not really. It says "Dear creator" and "We love your content," with no name, no mention of a post of yours, and no specific product. Your fee is hidden behind the login. The $500 to $2,000 per post range is also high for an account of about 8,000 followers, which is another reason for caution. It reads like a mass mailing.
+
+**4. How to confirm through official channels**
+- Type `solvane.example` into your browser yourself and look for a press, creator, or partnerships page and contact address.
+- Message the official Solvane Instagram account you already follow, or use the contact details on their site, and ask whether they sent this offer and whether they run a "Winter Glow" campaign. Don't reply to this email.
+- Real brands don't ask for your Instagram password, a texted code, or an upfront payment from creators. Once you've confirmed with the real brand, a real offer would come from their actual domain.
+
+**If you already clicked or entered anything:** change your Instagram password, turn on two-factor authentication, and check your logged-in devices. Don't reply with any code, and don't open the zip. You can report the email as phishing in your mail app.
+
+The choice is yours, but nothing here gives a reason to trust it. The brand itself may be real, but this email doesn't appear to come from them.
