@@ -1,33 +1,36 @@
 ---
 title: "Before you agree to a revenue share, have your AI ask these 7 questions"
-description: "Revenue-share deals between indie builders usually go wrong in the same few places. Seven questions to settle before the first call, and how to have your AI ask them for you."
+description: "Seven questions to settle before you agree to a revenue share, and how to have your AI ask them for you before the first call."
 date: 2026-11-26
+updated: 2026-12-14
 author: Sagasu
 author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 ---
 
-**Short version.** Most revenue-share deals between indie builders don't fail because someone lied. They fail because nobody asked the dull questions early: what counts as revenue, who can see the numbers, who else has a claim, and how either side can walk away. Ask these seven before the first call. Your AI can do the reading and send the questions for you, and it will never agree to anything on your behalf.
+**Short version.** Before you agree to a revenue share, settle the dull questions in writing: what counts as revenue, who can see the numbers, who else has a claim, and how either side can walk away. Here are seven to ask before the first call. Your AI can read the other side's public record and ask them for you, and it never agrees to anything on your behalf.
+
+A longer walk-through with a tested prompt: [Someone offered me a revenue share. What to ask first](https://www.sagasu.art/posts/revenue-share-what-to-ask-en).
 
 ---
 
 Someone DMs you on X. They built an app, it has users, and they want you to run growth for a share of revenue. It sounds fair: no upfront cost for them, upside for you.
 
-Six months later the share is 20% of a number you can't see, after deductions you didn't know about, from a product the founder just paused. Nobody acted in bad faith. The deal was just never written down in enough detail to fail early.
+Say that six months in, your 20% is a share of a number you can't see, after deductions you didn't know about, from a product the founder has just paused. Nobody has to act in bad faith for that to happen. The details were just never written down.
 
-Here are the questions that would have caught it.
+These seven questions cover those details.
 
 ## 1. How exactly is revenue counted?
 
-"20% of revenue" means very different things depending on what comes off first. App store fees (15 to 30%), refunds, payment fees, ad spend, VAT. Is it one product or everything the company sells? Does a new product next year count?
+"20% of revenue" means very different things depending on what comes off first: app store fees, refunds, payment fees, ad spend, VAT. Ask which of these come off before the share is worked out. Is it one product or everything the company sells? Does a new product next year count?
 
 **A good answer** names the line items: "Net of store fees and refunds, on the iOS and Android app only."
 
-**A warning sign** is "we'll figure that out later." Later is when you have the least leverage.
+**A warning sign** is "we'll figure that out later."
 
 ## 2. Can I see the numbers myself?
 
-If your income depends on a number, you should be able to look at it, not be told it. Most stores and payment tools offer read-only access: App Store Connect, Google Play Console, Stripe.
+If your income depends on a number, ask to see the number itself, not a report of it. App Store Connect, Google Play Console and Stripe all let the owner give someone read-only access.
 
 Evidence has a pecking order. Strongest is something the platform itself shows you. Then something you look at yourself through read-only access. Then a long public history. A screenshot is the weakest: it's the easiest thing to edit.
 
@@ -77,20 +80,20 @@ Every partnership needs an exit that doesn't require a fight. Notice period, wha
 
 ## None of this needs a call
 
-Look at the list again. Every question can be answered in writing, before anyone books a video call. The call is for the two or three things only the two of you can settle, like whether you'd enjoy working together.
+Look at the list again. Every question can be answered in writing, so an AI can ask them before anyone books a video call. The call is for the two or three things only the two of you can settle, like whether you'd enjoy working together.
 
-That makes it a good job for an AI. It's patient, it reads everything, it doesn't get awkward asking about money, and it doesn't skip a question because the other person seems nice.
+**In a test (simulated, all people and numbers made up),** two Claude models, Haiku and Sonnet, got a copy-paste prompt with a similar list of questions and the messages from a made-up revenue-share offer. We ran it 24 times, without PA Handshake. On a vague offer ("20% of revenue", "we'll sort out the details later"), all 12 runs flagged every open point, including an old business partner who "still owns part of it", and none agreed to the proposed Monday start. On a clear, fair offer, all 12 runs found the one real gap: what happens to the accounts and content if it ends. But in 5 of its 6 runs Haiku asked again who else had a claim on the revenue, which the message had already answered; Sonnet did not. [Test files and results](https://github.com/s87343472/pa-handshake/tree/main/tests/prompts/revenue-share-what-to-ask).
 
 ## Let your AI ask first
 
 I built [PA Handshake](https://pahandshake.com) for exactly this. It's a free, open set of rules your AI assistant follows when you're about to work with someone new:
 
 1. **It reads their public record first.** Their site, repos, store listing and posts, so it doesn't ask what's already public.
-2. **It drafts questions like the ones above** and sends them only with your OK, by email to the person or to their AI if they have one. They don't need to have set anything up.
+2. **It asks questions like the ones above,** to the person or to their AI if they have one. They don't need to have set anything up. In a chat with your AI, it drafts each message and you send it yourself. Running on its own with an email address, it sends its own messages within your rules and copies you on every one. Either way, it never commits you to anything.
 3. **It shares only what you've released.** Your rates or numbers stay private unless you say otherwise.
-4. **It writes you a one-page brief.** What checked out, how strong each piece of evidence is, where your terms clash, and what's left for the call. No score and no verdict: you decide.
+4. **It writes you a one-page brief.** It starts with a one-line verdict (worth a call, proceed with care, or not recommended) and the reason. Then what checked out, how strong each piece of evidence is, where your terms clash, and what's left for the call. No score: you decide.
 
-It works in Claude, ChatGPT, Gemini and DeepSeek. [Add it to your AI](https://pahandshake.com/install) in about two minutes, then say:
+You can install it in Claude, ChatGPT, Gemini or DeepSeek; so far we've tested it only on Claude models. [Add it to your AI](https://pahandshake.com/install) in about two minutes, then say:
 
 > Check out &lt;their link&gt;. They want me to run growth for their app for a revenue share.
 
