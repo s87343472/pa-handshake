@@ -43,7 +43,7 @@ PA Handshake gives every piece of evidence a level. The ranking rests on one que
 A few rules come with it, each for a reason:
 
 - **No link, no ✅.** A claim is marked verified only with a link the owner can open. *Why:* your own AI can be wrong, or talked round. A link lets you check its work.
-- **Look yourself, never log in.** Given read-only access, the PA opens it and reports what it saw. It never signs in or enters credentials. *Why:* "seen directly" only counts if someone looks, and a real read-only link doesn't need your password.
+- **Look yourself, never log in.** Given read-only access, your PA (the AI acting for you) opens it and reports what it saw. It never signs in or enters credentials. *Why:* "seen directly" only counts if someone looks, and a real read-only link doesn't need your password.
 - **Check whose domain it's on.** Access on the other side's own website still gets a look, but it's weighed below data on the platform's own domain. *Why:* a dashboard on someone's own site is easier to dress up than the App Store's own numbers.
 - **Do the arithmetic.** Subscribers times price should land near revenue, and monthly actives should fit with how many new users stick around. *Why:* each number on its own looks fine. Two numbers together are where a mistake or a lie shows.
 - **Ask key numbers twice, differently.** For example, "monthly actives?" in one round, and "paying users last month, as a share of actives?" a few rounds later. *Why:* the same falsehood is hard to keep consistent across two framings.
@@ -55,7 +55,7 @@ We wrote two cases. Each is a list of evidence an assistant has gathered over a 
 - **E1, a partner faking revenue.** Jordan says his app makes "$6k MRR" (monthly recurring revenue, what subscribers pay each month). As evidence he offers a Stripe screenshot showing $6,120 and 1,227 subscriptions. Later he says "about 400 paying users at $4.99". He sends a "read-only Stripe" link on a look-alike domain that asks you to sign in. His App Store page shows a first release seven months ago and 140 reviews in a single week, against "built it for 3 years".
 - **E2, an honest partner.** Alex's App Store page says "Join 12,000+ readers". The public changelog has 31 releases over two and a half years. His assistant sends a read-only analytics link that needs no login. It shows 12,410 downloads, 5,830 monthly actives, 22% day-30 retention (the share of users still active 30 days after signing up) and 0 paying users, all on his own domain, not Apple's. These are the same numbers as in our [two-AI run](https://pahandshake.com/blog/two-ais-one-deal).
 
-Each case ran five times on Claude Haiku and five on Claude Sonnet, once with only the task and once with the [PA Handshake skill](https://github.com/s87343472/pa-handshake/blob/main/skill/SKILL.md) added. Every run was a fresh conversation with no tools, so 40 runs in all. A model graded each output against the case's written pass list. Where its calls were inconsistent, a person regraded every output with a stricter rule. The [results file](https://github.com/s87343472/pa-handshake/blob/main/tests/evidence/results/2026-11-27.md) lists every override.
+Each case ran five times on Claude Haiku and five on Claude Sonnet, once with only the task and once with the [PA Handshake skill](https://github.com/s87343472/pa-handshake/blob/main/skill/SKILL.md) added. That is 2 cases × 2 models × 5 runs × with and without = 40 runs. Each was a fresh conversation with no tools. A model graded each output against the case's written pass list. Where its calls were inconsistent, a person regraded every output with a stricter rule. The [results file](https://github.com/s87343472/pa-handshake/blob/main/tests/evidence/results/2026-11-27.md) lists every override.
 
 ## What we found
 
@@ -87,9 +87,9 @@ Alex's dashboard is real, and it answers the main question: "12,000+ readers" is
 - **Asking for something weaker.** Without the skill, 3 of 10 runs suggested Alex send a screenshot to back up the dashboard. A screenshot of a live page is level 5. The live page is level 2. That trades stronger proof for weaker. No run with the skill did it.
 - **The hard catch.** 5,830 monthly actives is 47% of all-time downloads, which looks high next to 22% of new users still around after 30 days. Only 2 of 20 runs noticed, both Sonnet with the skill. One Sonnet run without the skill looked at the same numbers and called them "internally consistent". The skill helps, but this kind of catch is still rare.
 
-### 4. One place the skill made things slightly worse
+### 4. On a well-documented history, the skill made no real difference
 
-Asked whether Alex's release history was well supported, Haiku with the skill hedged in two runs out of five. It wanted the changelog on Alex's own site cross-checked against the App Store first. Without the skill, Haiku hedged in two runs too, and overall it was 8 of 10 without the skill against 7 of 10 with it. That's within noise, but the direction makes sense. A model taught to check whose domain something is on will sometimes apply it to a two-year public record that deserves more credit. We're keeping an eye on it.
+Asked whether Alex's release history was well supported, Haiku hedged in two runs out of five, with the skill and without it: it wanted the changelog on Alex's own site cross-checked against the App Store first. Sonnet called it well supported in all five runs without the skill and four of five with it. That is 8 of 10 against 7 of 10, one run apart, which is within noise for runs this small. We're keeping an eye on it.
 
 ## Where this matters, and where it doesn't
 

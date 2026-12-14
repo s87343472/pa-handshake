@@ -22,7 +22,7 @@ These seven questions cover those details.
 
 ## 1. How exactly is revenue counted?
 
-"20% of revenue" means very different things depending on what comes off first: app store fees, refunds, payment fees, ad spend, VAT. Store fees come off before any share is worked out. Is it one product or everything the company sells? Does a new product next year count?
+"20% of revenue" means very different things depending on what comes off first: app store fees, refunds, payment fees, ad spend, VAT. Ask which of these come off before the share is worked out. Is it one product or everything the company sells? Does a new product next year count?
 
 **A good answer** names the line items: "Net of store fees and refunds, on the iOS and Android app only."
 
