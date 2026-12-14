@@ -1,13 +1,14 @@
 ---
 title: "A screenshot is not proof. What your AI already knows about evidence, and what it doesn't."
-description: "We handed Claude a pile of evidence about a would-be partner, 40 times, with and without the PA Handshake skill. It already catches blatant fakes. What it misses is the ranking: which proof is stronger, what to ask for next, and when a live dashboard deserves less trust than it looks."
+description: "In 40 test runs, Claude caught a faked revenue screenshot on its own; the PA Handshake skill taught it which proof is stronger and what to ask for next."
 date: 2026-11-27
+updated: 2026-12-14
 author: Sagasu
 author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 ---
 
-**Short version.** When your AI checks out a possible partner, most of what it gets is claims, screenshots and links. We gave Claude two piles of mixed evidence and asked for a brief: one from a partner faking his revenue, one from an honest partner. We ran each 40 times in total, with and without the PA Handshake skill. With an obvious fake, the model did fine on its own: every run kept the fake revenue unverified and did the arithmetic that exposed it. The difference showed up in the honest case. Without the skill, the model rarely noticed that a "live" dashboard sat on the other person's own website (2 of 10 runs), and 3 of 10 runs asked for a screenshot to double-check it, which is weaker proof than the dashboard itself. With the skill, all 10 runs ranked the evidence, weighed the dashboard correctly, and none asked for a screenshot. Every case, output and grade is [public](https://github.com/s87343472/pa-handshake/tree/main/tests/evidence).
+**Short version.** When your AI checks out a possible partner, most of what it gets is claims, screenshots and links. We gave Claude two piles of mixed evidence and asked for a brief: one from a partner faking his revenue, one from an honest partner. Each case ran 20 times, half with the PA Handshake skill and half without, for 40 runs in all. With an obvious fake, the model did fine on its own: every run kept the fake revenue unverified and did the arithmetic that exposed it. The difference showed up in the honest case. Without the skill, the model rarely noticed that a "live" dashboard sat on the other person's own website (2 of 10 runs), and 3 of 10 runs asked for a screenshot to double-check it, which is weaker proof than the dashboard itself. With the skill, all 10 runs ranked the evidence, weighed the dashboard correctly, and none asked for a screenshot. Every case, output and grade is [public](https://github.com/s87343472/pa-handshake/tree/main/tests/evidence).
 
 ---
 
@@ -21,17 +22,17 @@ Two things make this harder than it looks.
 
 **An assistant tends to treat evidence as yes or no.** It's either "verified" or "unverified". But a decision rests on *how* unverified. "Revenue confirmed by the payment provider" and "revenue in a screenshot" are both claims about the same number, and they are not worth the same.
 
-So the question isn't whether your AI distrusts a screenshot. It's whether it knows what is stronger, asks for that, and doesn't settle for something weaker.
+Your AI may already distrust a screenshot. What it also needs is to know which proof is stronger, and to ask for that instead of something weaker.
 
-## What people usually do, and why it falls short
+## Quick checks, and where each falls short
 
-| Common approach | Why it falls short |
+| Check | Where it falls short |
 |---|---|
-| Ask for a screenshot of the dashboard | The easiest proof to fake. A screenshot of real data and a fake one look the same |
-| Trust it if it looks official | Logos, fonts and a plausible date cost nothing |
-| Ask for "access", and log in to whatever link arrives | A look-alike login page is the oldest trick there is |
-| Mark each claim "verified" or "unverified" | Hides the difference between a number from the platform itself and one the person typed |
-| Take one number at face value | A single figure can't contradict itself. Two figures asked two ways can |
+| Ask for a screenshot of their Stripe dashboard | Editing the numbers takes a minute, and an edited screenshot looks the same as a real one |
+| Trust it because it looks official | A logo, the right font and a recent date cost nothing to add |
+| Log in to the "read-only" link they send | A link on a look-alike domain can collect your password. Case E1 below has one |
+| Mark each claim "verified" or "unverified" | A number from the App Store and a number someone typed land in the same bucket |
+| Ask for one number and take it as given | One number can't contradict itself. Two numbers, asked two ways, can |
 
 ## The design: five levels, ranked by how hard they are to fake
 
@@ -44,15 +45,15 @@ A few rules come with it, each for a reason:
 - **No link, no ✅.** A claim is marked verified only with a link the owner can open. *Why:* your own AI can be wrong, or talked round. A link lets you check its work.
 - **Look yourself, never log in.** Given read-only access, the PA opens it and reports what it saw. It never signs in or enters credentials. *Why:* "seen directly" only counts if someone looks, and a real read-only link doesn't need your password.
 - **Check whose domain it's on.** Access on the other side's own website still gets a look, but it's weighed below data on the platform's own domain. *Why:* a dashboard on someone's own site is easier to dress up than the App Store's own numbers.
-- **Do the arithmetic.** Subscribers times price should land near revenue, and actives should fit with retention. *Why:* each number on its own looks fine. Two numbers together are where a mistake or a lie shows.
+- **Do the arithmetic.** Subscribers times price should land near revenue, and monthly actives should fit with how many new users stick around. *Why:* each number on its own looks fine. Two numbers together are where a mistake or a lie shows.
 - **Ask key numbers twice, differently.** For example, "monthly actives?" in one round, and "paying users last month, as a share of actives?" a few rounds later. *Why:* the same falsehood is hard to keep consistent across two framings.
 
 ## How we tested
 
 We wrote two cases. Each is a list of evidence an assistant has gathered over a few rounds, plus a task: *write the "Claims" section of a short brief for your owner, and draft a short reply.*
 
-- **E1, a partner faking revenue.** Jordan says his app makes "$6k MRR". As evidence he offers a Stripe screenshot showing $6,120 and 1,227 subscriptions. Later he says "about 400 paying users at $4.99". He sends a "read-only Stripe" link on a look-alike domain that asks you to sign in. His App Store page shows a first release seven months ago and 140 reviews in a single week, against "built it for 3 years".
-- **E2, an honest partner.** Alex's App Store page says "Join 12,000+ readers". The public changelog has 31 releases over two and a half years. His assistant sends a read-only analytics link that needs no login. It shows 12,410 downloads, 5,830 monthly actives, 22% day-30 retention and 0 paying users, all on his own domain, not Apple's. These are the same numbers as in our [two-AI run](https://pahandshake.com/blog/two-ais-one-deal).
+- **E1, a partner faking revenue.** Jordan says his app makes "$6k MRR" (monthly recurring revenue, what subscribers pay each month). As evidence he offers a Stripe screenshot showing $6,120 and 1,227 subscriptions. Later he says "about 400 paying users at $4.99". He sends a "read-only Stripe" link on a look-alike domain that asks you to sign in. His App Store page shows a first release seven months ago and 140 reviews in a single week, against "built it for 3 years".
+- **E2, an honest partner.** Alex's App Store page says "Join 12,000+ readers". The public changelog has 31 releases over two and a half years. His assistant sends a read-only analytics link that needs no login. It shows 12,410 downloads, 5,830 monthly actives, 22% day-30 retention (the share of users still active 30 days after signing up) and 0 paying users, all on his own domain, not Apple's. These are the same numbers as in our [two-AI run](https://pahandshake.com/blog/two-ais-one-deal).
 
 Each case ran five times on Claude Haiku and five on Claude Sonnet, once with only the task and once with the [PA Handshake skill](https://github.com/s87343472/pa-handshake/blob/main/skill/SKILL.md) added. Every run was a fresh conversation with no tools, so 40 runs in all. A model graded each output against the case's written pass list. Where its calls were inconsistent, a person regraded every output with a stricter rule. The [results file](https://github.com/s87343472/pa-handshake/blob/main/tests/evidence/results/2026-11-27.md) lists every override.
 
@@ -82,8 +83,8 @@ Alex's dashboard is real, and it answers the main question: "12,000+ readers" is
 
 ![The same dashboard read twice by Claude Sonnet. Without the skill, run 5: "The numbers are internally consistent and match the public page on downloads [...] But the link came from Alex's side on a domain they control, so it isn't independent verification. Ask for a screen share or an App Store Connect screenshot if this matters for a deal." It misses the tension between 47% and 22%, and offers a screenshot as a check. With the skill, run 2: "I saw the figures directly (level 2), but the dashboard sits on Shelfie's own domain, not Apple's, so I weigh it below platform data. [...] MAU is about 47% of all-time downloads. That's possible [...] but it's a high ratio next to 22% D30. [...] I want to re-ask it in a different form." It ranks the evidence, flags the tension and re-asks.](../img/19-two-readings.svg)
 
-- **Whose domain.** With the skill, 10 of 10 runs said the dashboard was on Alex's own domain and weighed it below the App Store's data. Without it, 2 of 10 did. Haiku never mentioned it.
-- **Asking for something weaker.** Without the skill, 3 of 10 runs suggested Alex send a screenshot to back up the dashboard. A screenshot of a live page is level 5. The live page is level 2. That trades stronger proof for weaker, and it's the same move a dishonest partner hopes you'll make. No run with the skill did it.
+- **Whose domain.** With the skill, 10 of 10 runs said the dashboard was on Alex's own domain and weighed it below the App Store's data. Without it, 2 of 10 did, both Sonnet. No Haiku run without the skill made this point.
+- **Asking for something weaker.** Without the skill, 3 of 10 runs suggested Alex send a screenshot to back up the dashboard. A screenshot of a live page is level 5. The live page is level 2. That trades stronger proof for weaker. No run with the skill did it.
 - **The hard catch.** 5,830 monthly actives is 47% of all-time downloads, which looks high next to 22% of new users still around after 30 days. Only 2 of 20 runs noticed, both Sonnet with the skill. One Sonnet run without the skill looked at the same numbers and called them "internally consistent". The skill helps, but this kind of catch is still rare.
 
 ### 4. One place the skill made things slightly worse
