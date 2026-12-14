@@ -13,7 +13,7 @@ author_x: https://x.com/sujingshen
 - Add it to your AI: [pahandshake.com/install](https://pahandshake.com/install)
 - Spec, skill and examples: [github.com/s87343472/pa-handshake](https://github.com/s87343472/pa-handshake)
 
-![Overview: you give your PA a person and a direction; it reads their public history, runs up to 10 rounds of email with them or their PA, and returns a one-page brief. You decide whether to take the call.](../img/01-overview.svg)
+![Overview: you give your PA a person and a direction; it reads their public history, runs up to 10 rounds of messages with them or their PA, by email or a chat app, and returns a one-page brief. You decide whether to take the call.](../img/01-overview.svg)
 
 ---
 
@@ -46,7 +46,7 @@ The rest of this post explains why it works the way it does.
 
 **It has to work one-sided.** Most agent-to-agent ideas assume the other side also runs a compatible agent. That kills adoption: nobody gets value until both sides have set it up, so nobody sets it up. So I made this the first design principle. If the other person has no agent, your agent still reads their public record and writes to them like a polite assistant would. If they do have one, the two agents run the rounds between themselves and it just goes faster.
 
-![Two modes. A: they have no agent, so your PA reads their public history and emails them directly, and they can stop at any time. B: they have an agent, so the two agents run the rounds and each owner gets a copy of every message.](../img/02-modes.svg)
+![Two modes. A: they have no agent, so your PA reads their public history and messages them directly, and they can stop at any time. B: they have an agent, so the two agents run the rounds and each owner gets a copy of every message.](../img/02-modes.svg)
 
 **Nobody has to sign up for anything.** PA Handshake is a shared way of behaving: what an agent may ask, what it may share, how it weighs evidence, what the report looks like. Any agent that follows the rules can take part. The spec (the written rules, [SPEC.md](https://github.com/s87343472/pa-handshake/blob/main/SPEC.md)) covers conduct only, not the channel the messages travel over. v0.1 runs over anything that carries plain text: email, or a chat app the two people already use, with each person copying their AI's messages across. Later it could run over A2A (an open protocol for AI agents to message each other) or a similar protocol, with the same rules.
 

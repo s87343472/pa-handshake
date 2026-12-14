@@ -11,5 +11,5 @@
 <line class="l d" x1="400" y1="190" x2="400" y2="277" marker-end="url(#a)"/><text class="s" x="410" y="240">② read their history first</text>
 <path class="l d" d="M685,190 V312 H478" marker-end="url(#a)"/><text class="s" x="580" y="304" text-anchor="middle">their public record</text>
 <line class="l" x1="115" y1="190" x2="115" y2="277" marker-end="url(#a)"/>
-<text class="s" x="40" y="60">All messages are plain email. You get a copy of every one your PA sends.</text>
+<text class="s" x="40" y="60">Messages go by email or a chat app. You see every one your PA sends.</text>
 </svg>
