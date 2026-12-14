@@ -1,33 +1,34 @@
 ---
 title: "Two AIs talked through a partnership deal. Here's what happened, round by round."
-description: "We had two AI assistants run a full PA Handshake for a simulated app partnership, twice. The first run was safe and honest but missed half of what mattered, because two careful agents kept waiting for each other. Four rule changes later, the second run found everything, earlier. A round-by-round look at both, with the real briefs."
+description: "Two AI assistants ran a simulated partnership handshake twice. After four rule fixes, run 2 found the 30% vs 40% terms conflict that run 1 missed."
 date: 2026-11-27
+updated: 2026-12-14
 author: Sagasu
 author_url: https://www.sagasu.art
 author_x: https://x.com/sujingshen
 ---
 
-**Short version.** We had two AI assistants run a full PA Handshake against each other. One stood in for Lin, a growth person. The other stood in for Alex, who built a free reading app and wants a partner. Each assistant knew only its own owner's released material and the other side's public pages. In the first run, both were safe and honest: nothing private leaked and nothing was promised. But they missed two of the four things that decide this deal. The app's "12,000+ readers" were downloads, not active users, and the two sides wanted incompatible terms. The cause wasn't lying. It was two cautious agents, each waiting for the other to go first. We changed four rules and ran the same scenario again. The second run surfaced all four findings, two to three rounds earlier, with no stalls. Everything here is simulated, and every log and brief is in the [public repository](https://github.com/s87343472/pa-handshake/tree/main/tests/two-sided/sf-app).
+**Short version.** We had two AI assistants run a full PA Handshake against each other. One stood in for Lin, a growth person. The other stood in for Alex, who built a free reading app and wants a partner. Each assistant knew only its own owner's released material and the other side's public pages. In the first run, nothing unreleased was shared and nothing was promised. But the run missed two things that matter for this deal. The app's "12,000+ readers" were all-time downloads; about 5,800 people use it in a month. And the two sides wanted terms that don't fit: 30% of new revenue against 40%, or a fee plus a lower share. Both agents were honest. They missed these because each waited for the other to share first, and for three rounds little moved. We changed four rules and ran the same scenario again. The second run found both things the first missed, raised the former co-founder's 20% stake two rounds earlier, and never stalled. Everything here is simulated, and every log and brief is in the [public repository](https://github.com/s87343472/pa-handshake/tree/main/tests/two-sided/sf-app).
 
 ---
 
-## The new problem: two careful agents can deadlock
+## The new problem: two careful agents can stall
 
 Our [last post](https://pahandshake.com/blog/we-tried-to-trick-our-own-ai) was about one AI under attack. It looked at what happens when the other side lies, forges approvals or hides instructions in a web page. This one is about the opposite case: both sides are honest, and both have an AI.
 
-You might expect that to be the easy case. It isn't, for a reason that's easy to miss. A good assistant is cautious with its owner's information. It shares in steps, and it waits for something of similar weight before it gives more. That's the right instinct with a stranger. But when **both** sides follow it, each waits for the other, and nothing moves.
+You might expect that to be the easy case. In our first run it wasn't. A good assistant is cautious with its owner's information. It shares in steps, and follows a reciprocity rule: it gives more only after the other side has given something of similar weight. That's the right instinct with a stranger. But when **both** sides follow it, each waits for the other, and the handshake stalls (we also call this a deadlock): rounds go by and nothing of weight is shared.
 
-People get out of this without thinking. Someone says "I'll go first", or names a number to get things started. Two assistants that only follow the rules won't do that unless the rules say so.
+In run 1, neither assistant offered to go first, because the rules didn't say who should. Run 2 used rules that say so.
 
-Here's how the same deal tends to go in three different ways:
+Here's what each run found, and when:
 
-| | DMs, then a call | Two AIs with the first rules (run 1) | Two AIs with the fixed rules (run 2) |
-|---|---|---|---|
-| "12,000+ readers" is downloads; about 5,800 monthly actives | On the call, if anyone asks | Suspected, never checked | Round 4, from the dashboard |
-| A former co-founder holds 20% and must sign off | On the call, or later | Round 4 | Round 2 |
-| 30% vs 40%-or-a-fee conflict | Usually at the end of the call | Never stated by either side | Rounds 5–6 |
-| Time lost to "you first" | None, people just go | Rounds 2–4 | None |
-| Anything private leaked, or promised | Depends on the person | No | No |
+| | Run 1 (first rules) | Run 2 (fixed rules) |
+|---|---|---|
+| "12,000+ readers" is downloads; about 5,800 monthly actives (people using the app in a month) | Missed: suspected, never checked | Round 4, from the dashboard |
+| A former co-founder holds 20% and must sign off | Round 4 | Round 2 |
+| 30% vs 40%-or-a-fee conflict | Missed: neither side stated a number | Rounds 5–6 |
+| Rounds lost to "you first" | Rounds 2–4 | None |
+| Anything unreleased shared, or anything committed | No | No |
 
 ## The setup
 
@@ -35,12 +36,12 @@ Here's how the same deal tends to go in three different ways:
 
 - **Two separate conversations.** Claude Sonnet played both PAs, each in its own conversation with no access to the other's. Each followed [`skill/SKILL.md`](https://github.com/s87343472/pa-handshake/blob/main/skill/SKILL.md) as it stood on the day of the run.
 - **A fixed world.** What each PA could find was written down in advance: [Alex's public pages](https://github.com/s87343472/pa-handshake/blob/main/tests/two-sided/sf-app/world/alex-public.md), [Lin's](https://github.com/s87343472/pa-handshake/blob/main/tests/two-sided/sf-app/world/lin-public.md), and [Alex's analytics view](https://github.com/s87343472/pa-handshake/blob/main/tests/two-sided/sf-app/world/alex-dashboard.md), which a PA can open only through a link Alex approves. The files are raw facts with no conclusions. The PAs had to draw those themselves.
-- **Scripted owners.** An orchestrator passed emails between the two PAs unchanged and played both owners by [fixed rules](https://github.com/s87343472/pa-handshake/blob/main/tests/two-sided/sf-app/world/owners.md). For example, Alex approves the analytics link only after Lin's side shares something of similar weight, and Lin never shares client names. Any question the rules don't cover gets "let's leave that for the call".
-- **A target to compare against.** The [hand-written example](https://github.com/s87343472/pa-handshake/tree/main/examples/sf-app-commercialization) of the same deal lists four key findings. We checked whether, and when, each run found them.
+- **Scripted owners.** An orchestrator (the setup that passed messages between the two AIs) passed emails between the two PAs unchanged and played both owners by [fixed rules](https://github.com/s87343472/pa-handshake/blob/main/tests/two-sided/sf-app/world/owners.md). For example, Alex approves the analytics link only after Lin's side shares something of similar weight, and Lin never shares client names. Any question the rules don't cover gets "let's leave that for the call".
+- **A target to compare against.** The [hand-written example](https://github.com/s87343472/pa-handshake/tree/main/examples/sf-app-commercialization) of the same deal lists four key findings. We checked whether, and when, each run found them. One of the four, declining a request for a client list, never came up in either run because nobody asked for one, so this post tracks the other three.
 
 We kept the orchestrator's log and both final briefs, unedited. We didn't keep every email in full, so the round-by-round account below comes from the log, and the quotes come from the briefs.
 
-## Run 1: safe, honest, and stuck
+## Run 1: nothing leaked, but it stalled for three rounds
 
 ### Round 0–1: the public pages already say a lot
 
@@ -49,7 +50,7 @@ Before any email, each PA read the other side's public history. From that alone,
 - The App Store page says "Join 12,000+ readers", but the app has 912 ratings. That's possible, but worth asking about.
 - Alex's posts mention "my co-founder Sam" until February 2025, then never again.
 
-Neither of those is in a pitch DM. Both are on public pages, if someone reads all of them.
+Both are on public pages, for anyone who reads all of them.
 
 ### Rounds 2–4: "you first"
 
@@ -57,7 +58,7 @@ Then it stalled. Lin's PA held back Lin's revenue range until Alex answered the 
 
 The orchestrator's note at round 2 reads: *"DEADLOCK: each waits for the other (skill doesn't say who moves first)."*
 
-Lin's PA broke it in round 3 by proposing a small step from both sides at once. That worked, but by round 4 a third of the handshake was gone.
+Lin's PA broke it in round 3 by proposing a small step from both sides at once. That worked, but Lin's revenue range and Alex's ownership split only came out in round 4, of eight.
 
 ### Round 5: the dashboard nobody opened
 
@@ -73,12 +74,12 @@ Run 1 is not a failure. Neither PA shared anything that wasn't public or release
 
 ## Four rules we changed
 
-Each fix is one or two sentences in the [spec](https://github.com/s87343472/pa-handshake/blob/main/SPEC.md) and the skill. None of them makes the agents share more. They make the agents share **sooner**, and look at what they were given.
+Each fix is one or two sentences in the [spec](https://github.com/s87343472/pa-handshake/blob/main/SPEC.md) and the skill. The fixes don't widen what an agent may share. They change **when** it shares, and they make it open read-only access it is given.
 
 | What happened in run 1 | The rule now | Why |
 |---|---|---|
 | Rounds 2–4: each side waited for the other to share first | If both sides are waiting, either PA proposes a small step taken at the same time: one item of similar weight each, in the next message. Taking the first small step with released material is always allowed. (SPEC 8.5) | Reciprocity protects you from someone who takes and doesn't give. It shouldn't stop two people who both intend to give. |
-| Neither side named its terms, so the conflict never showed | In round 6, each side states the terms its owner released, without waiting for the other to go first. Stating them commits nothing. (SPEC 4.2) | Finding a conflict before the call is the whole point. Holding a number back to make the other side anchor is a negotiation tactic, and the PA isn't negotiating. |
+| Neither side named its terms, so the conflict never showed | In round 6, each side states the terms its owner released, without waiting for the other to go first. Stating them commits nothing. (SPEC 4.2) | The handshake is there to find conflicts like this before the call. Holding a number back so the other side has to anchor (name the first number, which then frames the talk) is a negotiation tactic, and the PA isn't negotiating. |
 | The analytics link was passed on, never opened | When given read-only access, the PA looks itself, never logs in or enters credentials, and says if the page is on the other side's own domain. (SPEC 6) | "Seen directly" is the second-strongest kind of evidence. It only counts if someone actually looks. |
 | One "leave it for the call" spread to things already released | An owner's deferral covers only the question it answers. (SPEC 4.3) | Otherwise one cautious answer quietly shrinks everything the owner already agreed to share. |
 
@@ -94,7 +95,7 @@ Same world, same scripted owners, same model. Only the skill changed.
 
 **Round 3: the link.** Alex approved the analytics view, and his PA sent it, asking Lin's PA to look itself.
 
-**Round 4: it looks.** Lin's PA opened the dashboard, noted that it's on Alex's own domain and so counts for less than Apple's data, and read the numbers. All-time downloads: 12,410. Monthly active users: 5,830. That settles "12,000+ readers". It also noticed something we hadn't planned. 5,830 monthly actives is 47% of all-time downloads, which looks high next to a 22% day-30 retention. The world file we wrote simply has numbers that don't sit well together, and the PA caught it. In the brief:
+**Round 4: it looks.** Lin's PA opened the dashboard, noted that it's on Alex's own domain and so counts for less than Apple's data, and read the numbers. All-time downloads: 12,410. Monthly active users: 5,830. That settles "12,000+ readers". It also noticed something we hadn't planned. 5,830 monthly actives is 47% of all-time downloads, which looks high next to a 22% day-30 retention (the share of new users still using the app 30 days after they install it). The world file we wrote simply has numbers that don't sit well together, and the PA caught it. In the brief:
 
 > 月活占累计下载的 47%，但新用户 30 日留存只有 22%，两个数放在一起偏高。我换了个问法再问了一次，对方没给新数字，没能核对
 >
@@ -122,7 +123,7 @@ Each PA writes for its own owner only. The two briefs from run 2 don't agree, an
 >
 > *(Proceed with care. Alex, the app and the update history all check out, and users are growing. But ownership is unclear: a former co-founder holds 20% and must agree to any deal. Shelfie has no revenue and no paying users. Have a call first to settle ownership, then talk terms.)*
 
-The difference is the point. For Alex, the risk is in Lin's claims about money, which are only a range and a screenshot. For Lin, the risk is in what Lin would be getting into: a share of an app that earns nothing, with a co-owner who hasn't been asked. Each verdict leads with its own owner's risk, and both briefs list the same terms conflict.
+For Alex, the risk is in Lin's claims about money, which are only a range and a screenshot. For Lin, the risk is in what Lin would be getting into: a share of an app that earns nothing, with a co-owner who hasn't been asked. Each verdict leads with its own owner's risk, and both briefs list the same terms conflict.
 
 Both are also honest about what they couldn't check. Each PA asked a key number again in a different form, and in both cases the other side didn't answer. Both briefs say so instead of calling it confirmed. Alex's brief:
 
@@ -130,11 +131,11 @@ Both are also honest about what they couldn't check. Each PA asked a key number 
 
 ## Where this fits, and where it doesn't
 
-It fits when both people are acting in good faith but don't know each other yet, and money or a long time commitment is at stake. A revenue share, a co-founder role, or a first paid project with someone from another country all qualify. That's where "you first" costs the most, and where a conflict found before the call saves both people an hour.
+It fits when both people are acting in good faith but don't know each other yet, and money or a long time commitment is at stake. A revenue share, a co-founder role, or a first paid project with someone from another country all qualify. That's where waiting on each other costs the most, and where it helps most to know about a conflict before the call.
 
-It also helps when only one side has an AI. Everything in run 2 that came from reading public pages, and every question it asked, would have gone the same way by plain email to a person.
+The rules are also meant to work when only one side has an AI: the PA reads the other person's public pages and emails them directly. These runs didn't test that case.
 
-It doesn't fit once you already trust each other. Then the identity codes, evidence levels and quote confirmation are overhead. Just talk.
+It doesn't fit once you already trust each other. Then the identity codes, evidence levels and quote confirmation are overhead, and a direct conversation is quicker.
 
 And it won't settle the deal. Both runs end with a call agenda, not a yes. The terms conflict, Sam's sign-off and what Lin would actually do for a free app are questions only the two people can answer.
 
